@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Klinik Paneli — DentaFlow</title>
+  <link rel="icon" type="image/svg+xml" href="/assets/marks/logo.svg">
+  <link rel="stylesheet" href="/assets/css/app.css?v=3">
+</head>
+<body>
+  <div class="panel-shell">
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <img src="/assets/marks/logo.svg" alt="DentaFlow" style="width:32px;height:32px;border-radius:8px">
+        <div>
+          <div class="clinic-name" id="sb-clinic-name">Klinik Yükleniyor</div>
+          <div class="clinic-sub">Klinik Yönetim Sistemi</div>
+        </div>
+      </div>
+
+      <nav class="nav-group" id="sb-nav">
+        <button type="button" class="nav-item active" data-tab="takvim">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          Takvim ve Planlama <span class="nav-count" id="cnt-today">0</span>
+        </button>
+        <button type="button" class="nav-item" data-tab="kokpit">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+          Klinik Akış <span class="nav-count"></span>
+        </button>
+        <button type="button" class="nav-item" data-tab="hastalar">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          Hastalar ve Odontogram <span class="nav-count" id="cnt-patients">0</span>
+        </button>
+        <button type="button" class="nav-item" data-tab="lab">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 3h6v7l4.5 7.5A2 2 0 0 1 17.8 20H6.2a2 2 0 0 1-1.7-2.5L9 10V3z"/><line x1="8" y1="3" x2="16" y2="3"/></svg>
+          Lab ve ÜTS <span class="nav-count" id="cnt-lab">0</span>
+        </button>
+        <button type="button" class="nav-item" data-tab="tedaviler">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
+          Hizmet ve İşlemler
+        </button>
+        <button type="button" class="nav-item" data-tab="ekip">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          Hekim ve Ekip
+        </button>
+        <button type="button" class="nav-item" data-tab="ayarlar">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+          Klinik Ayarları
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <a id="sb-portal-link" href="#" target="_blank" class="btn btn-sm" style="background:rgba(255,255,255,0.06);border-color:rgba(255,255,255,0.12);color:#cbd5e1;justify-content:flex-start">
+          Hasta Randevu Portalı
+        </a>
+        <div style="display:flex;align-items:center;gap:10px;padding:10px;border-radius:8px;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);margin-top:4px">
+          <div id="sb-avatar" style="width:32px;height:32px;border-radius:8px;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:12px;flex-shrink:0">DT</div>
+          <div style="min-width:0;flex:1">
+            <div id="sb-user-name" style="font-size:13px;font-weight:600;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">...</div>
+            <div id="role-badge" style="font-size:11px;color:#94a3b8">Hekim</div>
+          </div>
+          <button type="button" id="logout-btn" title="Çıkış Yap" style="background:transparent;border:none;color:#94a3b8;cursor:pointer;padding:6px;border-radius:6px;display:flex;align-items:center;justify-content:center">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>
+          </button>
+        </div>
+      </div>
+    </aside>
+
+    <div class="panel-main">
+      <header class="panel-topbar">
+        <div style="display:flex;align-items:center;gap:12px">
+          <h1 id="page-title" style="margin:0;font-size:17px">Takvim & Planlama</h1>
+        </div>
+        <div style="display:flex;align-items:center;gap:8px">
+          <button type="button" id="quick-patient-btn" class="btn btn-sm">+ Yeni Hasta</button>
+          <button type="button" id="quick-appt-btn" class="btn btn-primary btn-sm">+ Randevu Planla</button>
+        </div>
+      </header>
+
+      <main class="panel-content" id="panel-content">
+        <div class="card card-pad muted">Klinik verileri yükleniyor...</div>
+      </main>
+    </div>
+  </div>
+
+  <nav class="mobile-nav" id="mobile-nav">
+    <button type="button" data-tab="takvim" class="active">Takvim</button>
+    <button type="button" data-tab="kokpit">Akış</button>
+    <button type="button" data-tab="hastalar">Hastalar</button>
+    <button type="button" data-tab="lab">Lab</button>
+    <button type="button" data-tab="tedaviler">İşlemler</button>
+    <button type="button" data-tab="ekip">Ekip</button>
+    <button type="button" data-tab="ayarlar">Ayarlar</button>
+  </nav>
+
+  <script type="module" src="/assets/js/panel.js?v=3"></script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+{
+  "port": 3200,
+  "platformName": "DentaFlow",
+  "trustProxy": false,
+  "secureCookies": false,
+  "sessionDays": 7,
+  "seedDemo": true,
+  "limits": {
+    "loginAttempts": 5,
+    "loginWindowMs": 900000,
+    "loginLockMs": 300000,
+    "bookingWindowMs": 600000,
+    "bookingPerIp": 10,
+    "bookingPerDay": 25,
+    "phoneActive": 3,
+    "phonePerDay": 6,
+    "lookupsPerHour": 40,
+    "signupsPerDay": 5
+  }
+}

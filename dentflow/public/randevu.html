@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hasta Randevu Portalı — DentaFlow</title>
+  <link rel="icon" type="image/svg+xml" href="/assets/marks/logo.svg">
+  <link rel="stylesheet" href="/assets/css/app.css">
+</head>
+<body>
+  <header class="site-nav">
+    <div class="site-nav-inner">
+      <div class="brand-mark">
+        <img src="/assets/marks/logo.svg" alt="Klinik">
+        <div>
+          <div id="cl-name" style="font-size:15px;line-height:1.2">Klinik Yükleniyor...</div>
+          <div id="cl-sub" class="muted small">Online Hasta Randevu Portalı</div>
+        </div>
+      </div>
+      <div style="display:flex;gap:8px;align-items:center">
+        <button type="button" id="toggle-lookup-btn" class="btn btn-sm">Randevu Sorgula</button>
+        <a id="staff-login-link" href="/c/dentaprime/giris" class="btn btn-ghost btn-sm">Personel Girişi</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" style="max-width:760px">
+    <div id="portal-disabled" class="card card-pad hidden" style="text-align:center">
+      <h2 style="margin:0 0 8px">Online Randevu Kapalı</h2>
+      <p class="muted">Bu klinik şu an online randevu kabul etmemektedir. Lütfen doğrudan klinik telefonundan ulaşın.</p>
+      <div id="cl-phone-fallback" class="mono" style="font-weight:600"></div>
+    </div>
+
+    <div id="booking-wrap" class="card card-pad">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:18px;flex-wrap:wrap;gap:8px">
+        <div>
+          <h1 style="margin:0;font-size:20px">Online Muayene & Randevu Talebi</h1>
+          <p class="muted small" style="margin:2px 0 0">İşlem, hekim ve uygun saat seçerek randevunuzu oluşturabilirsiniz.</p>
+        </div>
+        <span class="badge badge-teal">Anında Onay</span>
+      </div>
+
+      <div class="field">
+        <label>1. İşlem / Şikayet Türü Seçin</label>
+        <div id="proc-list" class="grid-2"></div>
+      </div>
+
+      <div class="grid-2" style="margin-top:8px">
+        <div class="field">
+          <label for="dentist-sel">2. Diş Hekimi</label>
+          <select class="select" id="dentist-sel"></select>
+        </div>
+        <div class="field">
+          <label for="date-sel">Tarih</label>
+          <input class="input" id="date-sel" type="date">
+        </div>
+      </div>
+
+      <div class="field">
+        <label>3. Uygun Saatler</label>
+        <div id="slot-grid" style="display:flex;flex-wrap:wrap;gap:8px"></div>
+      </div>
+
+      <form id="book-form" style="margin-top:16px;padding-top:16px;border-top:1px solid var(--border)">
+        <div class="grid-2">
+          <div class="field">
+            <label for="pt-name">Adınız Soyadınız</label>
+            <input class="input" id="pt-name" required placeholder="Örn: Mehmet Kaya">
+          </div>
+          <div class="field">
+            <label for="pt-phone">Cep Telefonu (5xx...)</label>
+            <input class="input" id="pt-phone" required placeholder="532 000 00 00">
+          </div>
+        </div>
+        <div class="grid-2">
+          <div class="field">
+            <label for="pt-coverage">Başvuru / Kurum Türü</label>
+            <select class="select" id="pt-coverage">
+              <option value="Bireysel">Bireysel</option>
+              <option value="Anlaşmalı Kurum">Anlaşmalı Kurum</option>
+              <option value="Özel Sigorta">Özel Sağlık Sigortası</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="pt-complaint">Kısa Şikayet / Not (Opsiyonel)</label>
+            <input class="input" id="pt-complaint" placeholder="Örn: Sağ alt dişte ağrı">
+          </div>
+        </div>
+        <div style="padding:10px 12px;background:var(--surface-2);border:1px solid var(--border);border-radius:8px;margin-bottom:12px;font-size:12px;color:var(--ink-2)">
+          <div style="margin-bottom:6px">
+            <strong>KVKK Aydınlatma (6698 s. Kanun):</strong> Randevu ve klinik bilgileri sağlık verisi kapsamında yalnızca muayene ve randevu teyit bilgilendirmesi amacıyla işlenir; randevu hatırlatma mesajları ticari kampanya içermez.
+          </div>
+          <label style="display:flex;align-items:center;gap:8px;cursor:pointer">
+            <input type="checkbox" id="pt-kvkk" checked>
+            <span>Aydınlatma metnini okudum.</span>
+          </label>
+          <label style="display:flex;align-items:center;gap:8px;cursor:pointer;margin-top:6px">
+            <input type="checkbox" id="pt-mkt">
+            <span>İsteğe bağlı: Klinik bilgilendirme ve hatırlatma dışındaki duyurular için iletişim izni veriyorum (zorunlu değildir).</span>
+          </label>
+        </div>
+        <div id="book-err" class="badge badge-danger hidden" style="margin-bottom:12px;width:100%;padding:8px 12px;border-radius:8px"></div>
+        <button type="submit" class="btn btn-primary" style="width:100%">Randevuyu Onayla</button>
+      </form>
+
+      <div id="book-success" class="hidden" style="text-align:center;padding:24px 12px">
+        <span class="badge badge-ok" style="margin-bottom:10px">Randevunuz Oluşturuldu</span>
+        <h2 id="succ-title" style="margin:0 0 8px"></h2>
+        <p id="succ-meta" class="muted"></p>
+        <div class="mono" id="succ-code" style="font-size:22px;font-weight:700;margin:12px 0"></div>
+        <button type="button" id="new-book-btn" class="btn btn-sm">Yeni Randevu Oluştur</button>
+      </div>
+    </div>
+
+    <div id="lookup-wrap" class="card card-pad hidden" style="margin-top:16px">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px">
+        <h2 style="margin:0;font-size:17px">Mevcut Randevularımı Sorgula</h2>
+        <button type="button" id="close-lookup-btn" class="btn btn-ghost btn-sm">Kapat</button>
+      </div>
+      <form id="lookup-form" style="display:flex;gap:8px;margin-bottom:14px">
+        <input class="input" id="lkp-phone" placeholder="5xx xxx xx xx" required>
+        <button type="submit" class="btn btn-primary">Sorgula</button>
+      </form>
+      <div id="lkp-results"></div>
+    </div>
+  </main>
+
+  <script type="module" src="/assets/js/randevu.js"></script>
+</body>
+</html>

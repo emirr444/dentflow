@@ -1,0 +1,3209 @@
+{
+  "version": 1,
+  "clinics": [
+    {
+      "id": "c_dentaprime",
+      "slug": "dentaprime",
+      "name": "DentaPrime Ağız ve Diş Sağlığı",
+      "status": "active",
+      "createdAt": "2026-06-19T09:00:00.000Z",
+      "settings": {
+        "clinicType": "poliklinik",
+        "hours": {
+          "0": {
+            "on": 0,
+            "s": 540,
+            "e": 1140
+          },
+          "1": {
+            "on": 1,
+            "s": 540,
+            "e": 1140
+          },
+          "2": {
+            "on": 1,
+            "s": 540,
+            "e": 1140
+          },
+          "3": {
+            "on": 1,
+            "s": 540,
+            "e": 1140
+          },
+          "4": {
+            "on": 1,
+            "s": 540,
+            "e": 1140
+          },
+          "5": {
+            "on": 1,
+            "s": 540,
+            "e": 1140
+          },
+          "6": {
+            "on": 1,
+            "s": 540,
+            "e": 1020
+          }
+        },
+        "brk": {
+          "on": 1,
+          "s": 750,
+          "e": 810
+        },
+        "step": 30,
+        "maxDays": 30,
+        "lead": 60,
+        "autoConfirm": 1,
+        "unitsCount": 3,
+        "onlineBookingEnabled": 1,
+        "currency": "TRY"
+      },
+      "branding": {
+        "accent": "#0284c7",
+        "tagline": "İmplantoloji, Estetik Diş Hekimliği ve Ortodonti Merkezi",
+        "description": "Nişantaşı kliniğimizde dijital gülüş tasarımı, 3D tomografi ve uzman hekim kadromuzla hizmet veriyoruz.",
+        "address": "Valikonağı Cad. No: 42/4, Nişantaşı, İstanbul",
+        "phone": "3380909900",
+        "email": "info@dentaprime.demo",
+        "loginTitle": "DentaPrime Klinik Sistemi",
+        "loginSubtitle": "Hekim ve asistan çalışma alanı. Hasta kartları, odontogram ve koltuk planı.",
+        "showPrices": 1
+      }
+    },
+    {
+      "id": "c_aestheticsmile",
+      "slug": "aesthetic-smile",
+      "name": "Aura Ortodonti & Estetik Diş",
+      "status": "active",
+      "createdAt": "2026-08-18T10:00:00.000Z",
+      "settings": {
+        "clinicType": "poliklinik",
+        "hours": {
+          "0": {
+            "on": 0,
+            "s": 540,
+            "e": 1140
+          },
+          "1": {
+            "on": 1,
+            "s": 540,
+            "e": 1140
+          },
+          "2": {
+            "on": 1,
+            "s": 540,
+            "e": 1140
+          },
+          "3": {
+            "on": 1,
+            "s": 540,
+            "e": 1140
+          },
+          "4": {
+            "on": 1,
+            "s": 540,
+            "e": 1140
+          },
+          "5": {
+            "on": 1,
+            "s": 540,
+            "e": 1140
+          },
+          "6": {
+            "on": 1,
+            "s": 540,
+            "e": 1020
+          }
+        },
+        "brk": {
+          "on": 1,
+          "s": 780,
+          "e": 840
+        },
+        "step": 30,
+        "maxDays": 30,
+        "lead": 60,
+        "autoConfirm": 1,
+        "unitsCount": 2,
+        "onlineBookingEnabled": 1,
+        "currency": "TRY"
+      },
+      "branding": {
+        "accent": "#0d9488",
+        "tagline": "Şeffaf Plak, Lamina ve Gülüş Tasarımı Kliniği",
+        "description": "Dijital ölçü ve kişiye özel estetik diş hekimliği çözümleri.",
+        "address": "Bağdat Cad. No: 188, Kadıköy, İstanbul",
+        "phone": "5339204411",
+        "email": "merhaba@aurasmile.demo",
+        "loginTitle": "Aura Ortodonti Paneli",
+        "loginSubtitle": "Klinik operasyon, tedavi ve hasta takip ekranı.",
+        "showPrices": 1
+      }
+    }
+  ],
+  "users": [
+    {
+      "id": "u_kerem",
+      "clinicId": "c_dentaprime",
+      "username": "dt.kerem",
+      "password": {
+        "algo": "scrypt",
+        "N": 16384,
+        "r": 8,
+        "p": 1,
+        "salt": "259358cb60625ac5fa6c1e57b585c7da",
+        "hash": "99d273bd7c6e6d08193b7a499c9a67d1e7645912733a64aeec611249e756a256bddd3fa49661774b22ba948ea4e03925b35f1a5487a13b4acd1394289279ef0c"
+      },
+      "role": "owner",
+      "staffId": "st_kerem",
+      "name": "Dt. Kerem Yılmaz",
+      "mustChangePassword": false,
+      "createdAt": "2026-06-19T09:00:00.000Z"
+    },
+    {
+      "id": "u_zeynep",
+      "clinicId": "c_dentaprime",
+      "username": "dt.zeynep",
+      "password": {
+        "algo": "scrypt",
+        "N": 16384,
+        "r": 8,
+        "p": 1,
+        "salt": "1268de4836b63d9a99a5dfd5fea478ca",
+        "hash": "d9541480f32e826f3c8dccf28af111e0cf788c88ac04d253870e3f2aaa1dc9f63fba035c387a62ffc1e6df58e54e6451cce2a9a3aa43c9f28a012cf2a20b5be6"
+      },
+      "role": "dentist",
+      "staffId": "st_zeynep",
+      "name": "Uzm. Dt. Zeynep Kaya",
+      "mustChangePassword": false,
+      "createdAt": "2026-06-29T09:00:00.000Z"
+    },
+    {
+      "id": "u_emre",
+      "clinicId": "c_dentaprime",
+      "username": "dt.emre",
+      "password": {
+        "algo": "scrypt",
+        "N": 16384,
+        "r": 8,
+        "p": 1,
+        "salt": "1268de4836b63d9a99a5dfd5fea478ca",
+        "hash": "d9541480f32e826f3c8dccf28af111e0cf788c88ac04d253870e3f2aaa1dc9f63fba035c387a62ffc1e6df58e54e6451cce2a9a3aa43c9f28a012cf2a20b5be6"
+      },
+      "role": "dentist",
+      "staffId": "st_emre",
+      "name": "Dt. Emre Demir",
+      "mustChangePassword": false,
+      "createdAt": "2026-07-19T09:00:00.000Z"
+    },
+    {
+      "id": "u_eda",
+      "clinicId": "c_dentaprime",
+      "username": "asistan.eda",
+      "password": {
+        "algo": "scrypt",
+        "N": 16384,
+        "r": 8,
+        "p": 1,
+        "salt": "1268de4836b63d9a99a5dfd5fea478ca",
+        "hash": "d9541480f32e826f3c8dccf28af111e0cf788c88ac04d253870e3f2aaa1dc9f63fba035c387a62ffc1e6df58e54e6451cce2a9a3aa43c9f28a012cf2a20b5be6"
+      },
+      "role": "assistant",
+      "staffId": "st_eda",
+      "name": "Eda Şahin",
+      "mustChangePassword": false,
+      "createdAt": "2026-07-19T09:00:00.000Z"
+    },
+    {
+      "id": "u_selin",
+      "clinicId": "c_aestheticsmile",
+      "username": "dt.selin",
+      "password": {
+        "algo": "scrypt",
+        "N": 16384,
+        "r": 8,
+        "p": 1,
+        "salt": "259358cb60625ac5fa6c1e57b585c7da",
+        "hash": "99d273bd7c6e6d08193b7a499c9a67d1e7645912733a64aeec611249e756a256bddd3fa49661774b22ba948ea4e03925b35f1a5487a13b4acd1394289279ef0c"
+      },
+      "role": "owner",
+      "staffId": "st_selin",
+      "name": "Uzm. Dt. Selin Arslan",
+      "mustChangePassword": false,
+      "createdAt": "2026-08-18T10:00:00.000Z"
+    },
+    {
+      "id": "u_mert",
+      "clinicId": "c_aestheticsmile",
+      "username": "dt.mert",
+      "password": {
+        "algo": "scrypt",
+        "N": 16384,
+        "r": 8,
+        "p": 1,
+        "salt": "1268de4836b63d9a99a5dfd5fea478ca",
+        "hash": "d9541480f32e826f3c8dccf28af111e0cf788c88ac04d253870e3f2aaa1dc9f63fba035c387a62ffc1e6df58e54e6451cce2a9a3aa43c9f28a012cf2a20b5be6"
+      },
+      "role": "dentist",
+      "staffId": "st_mert",
+      "name": "Dt. Mert Öztürk",
+      "mustChangePassword": false,
+      "createdAt": "2026-08-28T10:00:00.000Z"
+    }
+  ],
+  "staff": [
+    {
+      "id": "st_kerem",
+      "clinicId": "c_dentaprime",
+      "name": "Dt. Kerem Yılmaz",
+      "title": "Başhekim · İmplantoloji & Cerrahi",
+      "specialty": "İmplantoloji",
+      "role": "dentist",
+      "unit": 1,
+      "phone": "5321112233",
+      "color": "#0284c7",
+      "active": 1,
+      "hours": {
+        "0": {
+          "on": 0,
+          "s": 540,
+          "e": 1140
+        },
+        "1": {
+          "on": 1,
+          "s": 540,
+          "e": 1140
+        },
+        "2": {
+          "on": 1,
+          "s": 540,
+          "e": 1140
+        },
+        "3": {
+          "on": 1,
+          "s": 540,
+          "e": 1140
+        },
+        "4": {
+          "on": 1,
+          "s": 540,
+          "e": 1140
+        },
+        "5": {
+          "on": 1,
+          "s": 540,
+          "e": 1140
+        },
+        "6": {
+          "on": 1,
+          "s": 540,
+          "e": 1020
+        }
+      },
+      "createdAt": "2026-06-19T09:00:00.000Z"
+    },
+    {
+      "id": "st_zeynep",
+      "clinicId": "c_dentaprime",
+      "name": "Uzm. Dt. Zeynep Kaya",
+      "title": "Ortodonti Uzmanı",
+      "specialty": "Ortodonti",
+      "role": "dentist",
+      "unit": 2,
+      "phone": "5322223344",
+      "color": "#0d9488",
+      "active": 1,
+      "hours": {
+        "0": {
+          "on": 0,
+          "s": 540,
+          "e": 1140
+        },
+        "1": {
+          "on": 1,
+          "s": 540,
+          "e": 1140
+        },
+        "2": {
+          "on": 1,
+          "s": 540,
+          "e": 1140
+        },
+        "3": {
+          "on": 1,
+          "s": 540,
+          "e": 1140
+        },
+        "4": {
+          "on": 1,
+          "s": 540,
+          "e": 1140
+        },
+        "5": {
+          "on": 1,
+          "s": 540,
+          "e": 1140
+        },
+        "6": {
+          "on": 1,
+          "s": 540,
+          "e": 1020
+        }
+      },
+      "createdAt": "2026-06-29T09:00:00.000Z"
+    },
+    {
+      "id": "st_emre",
+      "clinicId": "c_dentaprime",
+      "name": "Dt. Emre Demir",
+      "title": "Endodonti & Restoratif Diş Hekimi",
+      "specialty": "Endodonti",
+      "role": "dentist",
+      "unit": 3,
+      "phone": "5323334455",
+      "color": "#4f46e5",
+      "active": 1,
+      "hours": {
+        "0": {
+          "on": 0,
+          "s": 540,
+          "e": 1140
+        },
+        "1": {
+          "on": 1,
+          "s": 540,
+          "e": 1140
+        },
+        "2": {
+          "on": 1,
+          "s": 540,
+          "e": 1140
+        },
+        "3": {
+          "on": 1,
+          "s": 540,
+          "e": 1140
+        },
+        "4": {
+          "on": 1,
+          "s": 540,
+          "e": 1140
+        },
+        "5": {
+          "on": 1,
+          "s": 540,
+          "e": 1140
+        },
+        "6": {
+          "on": 1,
+          "s": 540,
+          "e": 1020
+        }
+      },
+      "createdAt": "2026-07-19T09:00:00.000Z"
+    },
+    {
+      "id": "st_eda",
+      "clinicId": "c_dentaprime",
+      "name": "Eda Şahin",
+      "title": "Klinik Asistanı & Hasta Koordinatörü",
+      "specialty": "Asistan",
+      "role": "assistant",
+      "unit": 0,
+      "phone": "5324445566",
+      "color": "#64748b",
+      "active": 1,
+      "hours": {
+        "0": {
+          "on": 0,
+          "s": 540,
+          "e": 1140
+        },
+        "1": {
+          "on": 1,
+          "s": 540,
+          "e": 1140
+        },
+        "2": {
+          "on": 1,
+          "s": 540,
+          "e": 1140
+        },
+        "3": {
+          "on": 1,
+          "s": 540,
+          "e": 1140
+        },
+        "4": {
+          "on": 1,
+          "s": 540,
+          "e": 1140
+        },
+        "5": {
+          "on": 1,
+          "s": 540,
+          "e": 1140
+        },
+        "6": {
+          "on": 1,
+          "s": 540,
+          "e": 1020
+        }
+      },
+      "createdAt": "2026-07-19T09:00:00.000Z"
+    },
+    {
+      "id": "st_selin",
+      "clinicId": "c_aestheticsmile",
+      "name": "Uzm. Dt. Selin Arslan",
+      "title": "Kurucu · Ortodonti & Estetik",
+      "specialty": "Ortodonti",
+      "role": "dentist",
+      "unit": 1,
+      "phone": "5335556677",
+      "color": "#0d9488",
+      "active": 1,
+      "hours": {
+        "0": {
+          "on": 0,
+          "s": 540,
+          "e": 1140
+        },
+        "1": {
+          "on": 1,
+          "s": 540,
+          "e": 1140
+        },
+        "2": {
+          "on": 1,
+          "s": 540,
+          "e": 1140
+        },
+        "3": {
+          "on": 1,
+          "s": 540,
+          "e": 1140
+        },
+        "4": {
+          "on": 1,
+          "s": 540,
+          "e": 1140
+        },
+        "5": {
+          "on": 1,
+          "s": 540,
+          "e": 1140
+        },
+        "6": {
+          "on": 1,
+          "s": 540,
+          "e": 1020
+        }
+      },
+      "createdAt": "2026-08-18T10:00:00.000Z"
+    },
+    {
+      "id": "st_mert",
+      "clinicId": "c_aestheticsmile",
+      "name": "Dt. Mert Öztürk",
+      "title": "Estetik & Protez Uzmanı",
+      "specialty": "Protez",
+      "role": "dentist",
+      "unit": 2,
+      "phone": "5336667788",
+      "color": "#0284c7",
+      "active": 1,
+      "hours": {
+        "0": {
+          "on": 0,
+          "s": 540,
+          "e": 1140
+        },
+        "1": {
+          "on": 1,
+          "s": 540,
+          "e": 1140
+        },
+        "2": {
+          "on": 1,
+          "s": 540,
+          "e": 1140
+        },
+        "3": {
+          "on": 1,
+          "s": 540,
+          "e": 1140
+        },
+        "4": {
+          "on": 1,
+          "s": 540,
+          "e": 1140
+        },
+        "5": {
+          "on": 1,
+          "s": 540,
+          "e": 1140
+        },
+        "6": {
+          "on": 1,
+          "s": 540,
+          "e": 1020
+        }
+      },
+      "createdAt": "2026-08-28T10:00:00.000Z"
+    }
+  ],
+  "procedures": [
+    {
+      "id": "pr_1",
+      "clinicId": "c_dentaprime",
+      "name": "İlk Muayene & Panoramik Röntgen",
+      "category": "Muayene",
+      "duration": 30,
+      "price": 1200,
+      "onlineVisible": 1,
+      "description": "Detaylı ağız içi muayene, dijital röntgen ve tedavi planlaması.",
+      "active": 1,
+      "sort": 1
+    },
+    {
+      "id": "pr_2",
+      "clinicId": "c_dentaprime",
+      "name": "Diş Taşı Temizliği (Detertraj)",
+      "category": "Periodontoloji",
+      "duration": 30,
+      "price": 2400,
+      "onlineVisible": 1,
+      "description": "Ultrasonik temizlik ve polisaj işlemi.",
+      "active": 1,
+      "sort": 2
+    },
+    {
+      "id": "pr_3",
+      "clinicId": "c_dentaprime",
+      "name": "Kompozit Estetik Dolgu",
+      "category": "Konservatif",
+      "duration": 45,
+      "price": 3200,
+      "onlineVisible": 1,
+      "description": "Tek diş çürük temizliği ve estetik kompozit restorasyon.",
+      "active": 1,
+      "sort": 3
+    },
+    {
+      "id": "pr_4",
+      "clinicId": "c_dentaprime",
+      "name": "Kanal Tedavisi (Endodonti)",
+      "category": "Endodonti",
+      "duration": 60,
+      "price": 6500,
+      "onlineVisible": 1,
+      "description": "Döner alet sistemi ile tek/çok köklü kanal tedavisi.",
+      "active": 1,
+      "sort": 4
+    },
+    {
+      "id": "pr_5",
+      "clinicId": "c_dentaprime",
+      "name": "Zirkonyum Kuron Kaplama",
+      "category": "Protez",
+      "duration": 45,
+      "price": 11500,
+      "onlineVisible": 0,
+      "description": "Dijital ölçü ile yüksek dayanımlı zirkonyum kuron.",
+      "active": 1,
+      "sort": 5
+    },
+    {
+      "id": "pr_6",
+      "clinicId": "c_dentaprime",
+      "name": "Titanyum Dental İmplant",
+      "category": "İmplantoloji",
+      "duration": 60,
+      "price": 24000,
+      "onlineVisible": 0,
+      "description": "Avrupa menşeli titanyum implant cerrahisi (üst yapı hariç).",
+      "active": 1,
+      "sort": 6
+    },
+    {
+      "id": "pr_7",
+      "clinicId": "c_dentaprime",
+      "name": "20 Yaş Dişi Cerrahi Çekim",
+      "category": "Cerrahi",
+      "duration": 45,
+      "price": 5500,
+      "onlineVisible": 1,
+      "description": "Gömülü veya yarı gömülü 20'lik diş çekimi.",
+      "active": 1,
+      "sort": 7
+    },
+    {
+      "id": "pr_8",
+      "clinicId": "c_dentaprime",
+      "name": "Şeffaf Plak (Ortodonti Kontrol)",
+      "category": "Ortodonti",
+      "duration": 30,
+      "price": 3500,
+      "onlineVisible": 1,
+      "description": "Şeffaf plak ölçümü ve aylık ortodontik kontrol.",
+      "active": 1,
+      "sort": 8
+    },
+    {
+      "id": "pr_a1",
+      "clinicId": "c_aestheticsmile",
+      "name": "Ortodonti & Gülüş Analizi",
+      "category": "Muayene",
+      "duration": 30,
+      "price": 1500,
+      "onlineVisible": 1,
+      "description": "3D ağız içi tarama ve gülüş tasarımı ön değerlendirmesi.",
+      "active": 1,
+      "sort": 1
+    },
+    {
+      "id": "pr_a2",
+      "clinicId": "c_aestheticsmile",
+      "name": "Porselen Lamina (Veneer)",
+      "category": "Protez",
+      "duration": 60,
+      "price": 16500,
+      "onlineVisible": 0,
+      "description": "Minimum aşındırma ile estetik E-max yaprak porselen.",
+      "active": 1,
+      "sort": 2
+    },
+    {
+      "id": "pr_a3",
+      "clinicId": "c_aestheticsmile",
+      "name": "Ofis Tipi Diş Beyazlatma",
+      "category": "Konservatif",
+      "duration": 45,
+      "price": 7500,
+      "onlineVisible": 1,
+      "description": "LED aktivasyonlu tek seans profesyonel beyazlatma.",
+      "active": 1,
+      "sort": 3
+    }
+  ],
+  "patients": [
+    {
+      "id": "pt_1",
+      "clinicId": "c_dentaprime",
+      "name": "Ayşe Demirci",
+      "phone": "5327894512",
+      "birthYear": 1988,
+      "bloodType": "A Rh+",
+      "allergies": [
+        "Penisilin"
+      ],
+      "systemicConditions": [],
+      "notes": "Sağ üst azı dişinde sıcak-soğuk hassasiyeti ile başvurdu. Penisilin grubu antibiyotik reçete edilmeyecek.",
+      "odontogram": {
+        "14": {
+          "status": "filling",
+          "note": "Test kompozit dolgu"
+        },
+        "15": {
+          "status": "caries",
+          "note": "Mezyal çürük"
+        },
+        "16": {
+          "status": "root_canal",
+          "note": "Kanal tedavisi devam ediyor"
+        },
+        "26": {
+          "status": "filling",
+          "note": "Kompozit dolgu (2024)"
+        },
+        "36": {
+          "status": "crown",
+          "note": "Zirkonyum kuron"
+        },
+        "48": {
+          "status": "missing",
+          "note": "Çekilmiş"
+        }
+      },
+      "clinicalNotes": [
+        {
+          "id": "cn_1",
+          "date": "2026-12-02",
+          "author": "Dt. Emre Demir",
+          "text": "16 nolu dişe ekstirpasyon ve kök kanal şekillendirmesi yapıldı. Geçici dolgu konuldu."
+        },
+        {
+          "id": "cn_2",
+          "date": "2026-12-13",
+          "author": "Dt. Emre Demir",
+          "text": "15 nolu dişte mezyal arayüz çürüğü tespit edildi, dolgu planlandı."
+        }
+      ],
+      "visitCount": 5,
+      "createdAt": "2026-09-17T10:00:00.000Z",
+      "lastVisit": "2026-12-16"
+    },
+    {
+      "id": "pt_2",
+      "clinicId": "c_dentaprime",
+      "name": "Murat Karahan",
+      "phone": "5356128890",
+      "birthYear": 1974,
+      "bloodType": "0 Rh+",
+      "allergies": [],
+      "systemicConditions": [
+        "Hipertansiyon",
+        "Kan Sulandırıcı"
+      ],
+      "notes": "Kardiyoloji konsültasyonu mevcut. Cerrahi öncesi tansiyon ölçümü yapılmalı.",
+      "odontogram": {
+        "14": {
+          "status": "crown",
+          "note": "Zirkonyum"
+        },
+        "24": {
+          "status": "filling",
+          "note": "MOD kompozit"
+        },
+        "36": {
+          "status": "implant",
+          "note": "Titanyum implant yerleştirildi, osteointegrasyon bekleniyor"
+        },
+        "37": {
+          "status": "missing",
+          "note": "Eski çekim"
+        },
+        "46": {
+          "status": "root_canal",
+          "note": "2023 kanal"
+        }
+      },
+      "clinicalNotes": [
+        {
+          "id": "cn_3",
+          "date": "2026-11-25",
+          "author": "Dt. Kerem Yılmaz",
+          "text": "36 bölgesine 4.1x10mm implant primer stabilite 35 Ncm ile yerleştirildi. Sütür atıldı."
+        }
+      ],
+      "visitCount": 5,
+      "createdAt": "2026-08-28T11:30:00.000Z",
+      "lastVisit": "2026-11-25"
+    },
+    {
+      "id": "pt_3",
+      "clinicId": "c_dentaprime",
+      "name": "Selin Aksoy",
+      "phone": "5423319904",
+      "birthYear": 1996,
+      "bloodType": "B Rh+",
+      "allergies": [
+        "Lateks"
+      ],
+      "systemicConditions": [],
+      "notes": "Şeffaf plak ortodonti hastası. Nitril eldiven kullanılmalı.",
+      "odontogram": {
+        "18": {
+          "status": "missing",
+          "note": "Gömülü çekildi"
+        },
+        "21": {
+          "status": "filling",
+          "note": "İnsizal estetik dolgu"
+        },
+        "28": {
+          "status": "missing",
+          "note": "Gömülü çekildi"
+        }
+      },
+      "clinicalNotes": [
+        {
+          "id": "cn_4",
+          "date": "2026-11-18",
+          "author": "Uzm. Dt. Zeynep Kaya",
+          "text": "Plak 8-9-10 teslim edildi. Alt ön bölgede IPR 0.2mm uygulandı."
+        }
+      ],
+      "visitCount": 7,
+      "createdAt": "2026-07-19T14:00:00.000Z",
+      "lastVisit": "2026-11-18"
+    },
+    {
+      "id": "pt_4",
+      "clinicId": "c_dentaprime",
+      "name": "Caner Yıldız",
+      "phone": "5384457712",
+      "birthYear": 1991,
+      "bloodType": "AB Rh+",
+      "allergies": [],
+      "systemicConditions": [],
+      "notes": "Düzenli yıllık kontrol hastası.",
+      "odontogram": {
+        "11": {
+          "status": "crown",
+          "note": "Zirkonyum prova aşamasında"
+        },
+        "21": {
+          "status": "crown",
+          "note": "Zirkonyum prova aşamasında"
+        },
+        "47": {
+          "status": "caries",
+          "note": "Oklüzal başlangıç çürüğü"
+        }
+      },
+      "clinicalNotes": [
+        {
+          "id": "cn_5",
+          "date": "2026-12-09",
+          "author": "Dt. Kerem Yılmaz",
+          "text": "11-21 prepare edildi, dijital ölçü alınıp Nova Dental Lab'a iletildi. Renk: A1."
+        }
+      ],
+      "visitCount": 4,
+      "createdAt": "2026-10-17T16:00:00.000Z",
+      "lastVisit": "2026-12-16"
+    },
+    {
+      "id": "pt_5",
+      "clinicId": "c_dentaprime",
+      "name": "Zehra Koç",
+      "phone": "5369012234",
+      "birthYear": 1982,
+      "bloodType": "0 Rh-",
+      "allergies": [],
+      "systemicConditions": [
+        "Tip 2 Diyabet"
+      ],
+      "notes": "HbA1c 6.8 — sabah randevuları tercih ediliyor.",
+      "odontogram": {
+        "25": {
+          "status": "caries",
+          "note": "Derin dentin çürüğü"
+        },
+        "35": {
+          "status": "filling",
+          "note": "Amalgam -> Kompozit değişimi"
+        }
+      },
+      "clinicalNotes": [],
+      "visitCount": 2,
+      "createdAt": "2026-11-11T09:30:00.000Z",
+      "lastVisit": "2026-12-06"
+    },
+    {
+      "id": "pt_a1",
+      "clinicId": "c_aestheticsmile",
+      "name": "Defne Korkmaz",
+      "phone": "5338881122",
+      "birthYear": 1994,
+      "bloodType": "A Rh+",
+      "allergies": [],
+      "systemicConditions": [],
+      "notes": "Üst 6 ön diş lamina planlaması.",
+      "odontogram": {
+        "11": {
+          "status": "crown",
+          "note": "E-max lamina"
+        },
+        "12": {
+          "status": "crown",
+          "note": "E-max lamina"
+        },
+        "13": {
+          "status": "crown",
+          "note": "E-max lamina"
+        },
+        "21": {
+          "status": "crown",
+          "note": "E-max lamina"
+        }
+      },
+      "clinicalNotes": [],
+      "visitCount": 3,
+      "createdAt": "2026-11-01T11:00:00.000Z",
+      "lastVisit": "2026-12-11"
+    }
+  ],
+  "treatments": [
+    {
+      "id": "tr_1",
+      "clinicId": "c_dentaprime",
+      "patientId": "pt_1",
+      "tooth": "16",
+      "procedureId": "pr_4",
+      "procedureName": "Kanal Tedavisi (Endodonti)",
+      "dentistId": "st_emre",
+      "status": "in_progress",
+      "price": 6500,
+      "note": "2. seans kanal dolumu yapılacak",
+      "plannedDate": "2026-12-02",
+      "completedDate": null,
+      "createdAt": "2026-12-02T10:00:00.000Z"
+    },
+    {
+      "id": "tr_2",
+      "clinicId": "c_dentaprime",
+      "patientId": "pt_1",
+      "tooth": "15",
+      "procedureId": "pr_3",
+      "procedureName": "Kompozit Estetik Dolgu",
+      "dentistId": "st_emre",
+      "status": "planned",
+      "price": 3200,
+      "note": "Kanal sonrası aynı seansta",
+      "plannedDate": "2026-12-16",
+      "completedDate": null,
+      "createdAt": "2026-12-13T11:00:00.000Z"
+    },
+    {
+      "id": "tr_3",
+      "clinicId": "c_dentaprime",
+      "patientId": "pt_2",
+      "tooth": "36",
+      "procedureId": "pr_6",
+      "procedureName": "Titanyum Dental İmplant",
+      "dentistId": "st_kerem",
+      "status": "completed",
+      "price": 24000,
+      "note": "Cerrahi tamamlandı",
+      "plannedDate": "2026-11-25",
+      "completedDate": "2026-11-25",
+      "createdAt": "2026-11-21T09:00:00.000Z"
+    },
+    {
+      "id": "tr_4",
+      "clinicId": "c_dentaprime",
+      "patientId": "pt_2",
+      "tooth": "36",
+      "procedureId": "pr_5",
+      "procedureName": "Zirkonyum Kuron Kaplama",
+      "dentistId": "st_kerem",
+      "status": "planned",
+      "price": 11500,
+      "note": "İmplant üstü protez (8 hafta sonra)",
+      "plannedDate": "2027-01-20",
+      "completedDate": null,
+      "createdAt": "2026-11-25T10:00:00.000Z"
+    },
+    {
+      "id": "tr_5",
+      "clinicId": "c_dentaprime",
+      "patientId": "pt_4",
+      "tooth": "11",
+      "procedureId": "pr_5",
+      "procedureName": "Zirkonyum Kuron Kaplama",
+      "dentistId": "st_kerem",
+      "status": "in_progress",
+      "price": 11500,
+      "note": "Prova bekleniyor",
+      "plannedDate": "2026-12-09",
+      "completedDate": null,
+      "createdAt": "2026-12-09T15:00:00.000Z"
+    },
+    {
+      "id": "tr_6",
+      "clinicId": "c_dentaprime",
+      "patientId": "pt_4",
+      "tooth": "21",
+      "procedureId": "pr_5",
+      "procedureName": "Zirkonyum Kuron Kaplama",
+      "dentistId": "st_kerem",
+      "status": "in_progress",
+      "price": 11500,
+      "note": "Prova bekleniyor",
+      "plannedDate": "2026-12-09",
+      "completedDate": null,
+      "createdAt": "2026-12-09T15:00:00.000Z"
+    },
+    {
+      "id": "tr_7",
+      "clinicId": "c_dentaprime",
+      "patientId": "pt_5",
+      "tooth": "25",
+      "procedureId": "pr_3",
+      "procedureName": "Kompozit Estetik Dolgu",
+      "dentistId": "st_emre",
+      "status": "planned",
+      "price": 3200,
+      "note": "Sabah randevusu",
+      "plannedDate": "2026-12-16",
+      "completedDate": null,
+      "createdAt": "2026-12-06T09:00:00.000Z"
+    }
+  ],
+  "payments": [
+    {
+      "id": "pay_1",
+      "clinicId": "c_dentaprime",
+      "patientId": "pt_1",
+      "amount": 4000,
+      "method": "Kredi Kartı",
+      "note": "Kanal tedavisi ön ödeme",
+      "date": "2026-12-02",
+      "recordedBy": "Eda Şahin",
+      "createdAt": "2026-12-02T11:00:00.000Z"
+    },
+    {
+      "id": "pay_2",
+      "clinicId": "c_dentaprime",
+      "patientId": "pt_2",
+      "amount": 24000,
+      "method": "Havale/EFT",
+      "note": "36 İmplant cerrahisi",
+      "date": "2026-11-25",
+      "recordedBy": "Dt. Kerem Yılmaz",
+      "createdAt": "2026-11-25T12:00:00.000Z"
+    },
+    {
+      "id": "pay_3",
+      "clinicId": "c_dentaprime",
+      "patientId": "pt_4",
+      "amount": 10000,
+      "method": "Kredi Kartı",
+      "note": "11-21 Zirkonyum peşinat",
+      "date": "2026-12-09",
+      "recordedBy": "Eda Şahin",
+      "createdAt": "2026-12-09T16:30:00.000Z"
+    }
+  ],
+  "labOrders": [
+    {
+      "id": "lab_1",
+      "clinicId": "c_dentaprime",
+      "patientId": "pt_4",
+      "dentistId": "st_kerem",
+      "tooth": "11, 21",
+      "workType": "Zirkonyum Kuron (2 Üye)",
+      "labName": "Nova Dental Lab",
+      "shade": "A1",
+      "status": "ready",
+      "sentDate": "2026-12-09",
+      "dueDate": "2026-12-16",
+      "cost": 4200,
+      "note": "Klinikte prova için teslim alındı",
+      "createdAt": "2026-12-09T16:00:00.000Z"
+    },
+    {
+      "id": "lab_2",
+      "clinicId": "c_dentaprime",
+      "patientId": "pt_3",
+      "dentistId": "st_zeynep",
+      "tooth": "Üst/Alt",
+      "workType": "Retainer Gece Plağı",
+      "labName": "OrthoTech Lab",
+      "shade": "Şeffaf",
+      "status": "sent",
+      "sentDate": "2026-12-14",
+      "dueDate": "2026-12-19",
+      "cost": 1600,
+      "note": "Dijital STL gönderildi",
+      "createdAt": "2026-12-14T14:00:00.000Z"
+    },
+    {
+      "id": "lab_3",
+      "clinicId": "c_dentaprime",
+      "patientId": "pt_2",
+      "dentistId": "st_kerem",
+      "tooth": "36",
+      "workType": "İmplant Üstü Ti-Base Zirkonyum",
+      "labName": "Nova Dental Lab",
+      "shade": "A2",
+      "status": "trial",
+      "sentDate": "2026-12-11",
+      "dueDate": "2026-12-17",
+      "cost": 3800,
+      "note": "Abutment uyum provası yapılacak",
+      "createdAt": "2026-12-11T11:00:00.000Z"
+    }
+  ],
+  "appointments": [
+    {
+      "id": "ap_t1",
+      "clinicId": "c_dentaprime",
+      "code": "482910",
+      "patientId": "pt_4",
+      "patientName": "Caner Yıldız",
+      "patientPhone": "5384457712",
+      "staffId": "st_kerem",
+      "unit": 1,
+      "procedureIds": [
+        "pr_5"
+      ],
+      "procedureNames": [
+        "Zirkonyum Kuron Prova"
+      ],
+      "date": "2026-12-16",
+      "startMin": 570,
+      "duration": 45,
+      "price": 0,
+      "status": "completed",
+      "source": "clinic",
+      "complaint": "11-21 Zirkonyum prova seansı",
+      "createdAt": "2026-12-09T16:00:00.000Z"
+    },
+    {
+      "id": "ap_t2",
+      "clinicId": "c_dentaprime",
+      "code": "591023",
+      "patientId": "pt_1",
+      "patientName": "Ayşe Demirci",
+      "patientPhone": "5327894512",
+      "staffId": "st_emre",
+      "unit": 3,
+      "procedureIds": [
+        "pr_4",
+        "pr_3"
+      ],
+      "procedureNames": [
+        "Kanal Tedavisi (Endodonti)",
+        "Kompozit Estetik Dolgu"
+      ],
+      "date": "2026-12-16",
+      "startMin": 600,
+      "duration": 60,
+      "price": 9700,
+      "status": "completed",
+      "source": "clinic",
+      "complaint": "16 kanal dolumu + 15 dolgu",
+      "createdAt": "2026-12-13T12:00:00.000Z"
+    },
+    {
+      "id": "ap_t3",
+      "clinicId": "c_dentaprime",
+      "code": "673114",
+      "patientId": "pt_3",
+      "patientName": "Selin Aksoy",
+      "patientPhone": "5423319904",
+      "staffId": "st_zeynep",
+      "unit": 2,
+      "procedureIds": [
+        "pr_8"
+      ],
+      "procedureNames": [
+        "Şeffaf Plak (Ortodonti Kontrol)"
+      ],
+      "date": "2026-12-16",
+      "startMin": 660,
+      "duration": 30,
+      "price": 3500,
+      "status": "confirmed",
+      "source": "clinic",
+      "complaint": "11. plak kontrolü",
+      "createdAt": "2026-12-11T10:00:00.000Z"
+    },
+    {
+      "id": "ap_t4",
+      "clinicId": "c_dentaprime",
+      "code": "782341",
+      "patientId": "pt_5",
+      "patientName": "Zehra Koç",
+      "patientPhone": "5369012234",
+      "staffId": "st_emre",
+      "unit": 3,
+      "procedureIds": [
+        "pr_3"
+      ],
+      "procedureNames": [
+        "Kompozit Estetik Dolgu"
+      ],
+      "date": "2026-12-16",
+      "startMin": 840,
+      "duration": 45,
+      "price": 3200,
+      "status": "confirmed",
+      "source": "online_portal",
+      "complaint": "Sol üst dişimde sızlama var",
+      "createdAt": "2026-12-15T18:20:00.000Z"
+    },
+    {
+      "id": "ap_t5",
+      "clinicId": "c_dentaprime",
+      "code": "894512",
+      "patientId": "pt_2",
+      "patientName": "Murat Karahan",
+      "patientPhone": "5356128890",
+      "staffId": "st_kerem",
+      "unit": 1,
+      "procedureIds": [
+        "pr_1"
+      ],
+      "procedureNames": [
+        "İmplant Kontrol & Röntgen"
+      ],
+      "date": "2026-12-16",
+      "startMin": 900,
+      "duration": 30,
+      "price": 0,
+      "status": "confirmed",
+      "source": "clinic",
+      "complaint": "36 implant kontrolü",
+      "createdAt": "2026-12-12T14:00:00.000Z"
+    },
+    {
+      "id": "ap_tm1",
+      "clinicId": "c_dentaprime",
+      "code": "912345",
+      "patientId": "pt_1",
+      "patientName": "Ayşe Demirci",
+      "patientPhone": "5327894512",
+      "staffId": "st_zeynep",
+      "unit": 2,
+      "procedureIds": [
+        "pr_2"
+      ],
+      "procedureNames": [
+        "Diş Taşı Temizliği (Detertraj)"
+      ],
+      "date": "2026-12-17",
+      "startMin": 600,
+      "duration": 30,
+      "price": 2400,
+      "status": "confirmed",
+      "source": "clinic",
+      "complaint": "6 aylık rutin temizlik",
+      "createdAt": "2026-12-16T08:00:00.000Z"
+    },
+    {
+      "id": "ap_h_988b9d4df4c333",
+      "clinicId": "c_dentaprime",
+      "code": "105000",
+      "patientId": "pt_1",
+      "patientName": "Ayşe Demirci",
+      "patientPhone": "5327894512",
+      "staffId": "st_emre",
+      "unit": 3,
+      "procedureIds": [
+        "pr_1"
+      ],
+      "procedureNames": [
+        "İlk Muayene & Panoramik Röntgen"
+      ],
+      "date": "2026-07-17",
+      "startMin": 540,
+      "duration": 30,
+      "price": 1200,
+      "status": "completed",
+      "source": "online_portal",
+      "complaint": "",
+      "createdAt": "2026-07-17T09:00:00.000Z"
+    },
+    {
+      "id": "ap_h_552b4f256ce74a",
+      "clinicId": "c_dentaprime",
+      "code": "105001",
+      "patientId": "pt_2",
+      "patientName": "Murat Karahan",
+      "patientPhone": "5356128890",
+      "staffId": "st_kerem",
+      "unit": 1,
+      "procedureIds": [
+        "pr_2"
+      ],
+      "procedureNames": [
+        "Diş Taşı Temizliği (Detertraj)"
+      ],
+      "date": "2026-07-14",
+      "startMin": 600,
+      "duration": 30,
+      "price": 2400,
+      "status": "completed",
+      "source": "clinic",
+      "complaint": "",
+      "createdAt": "2026-07-14T09:00:00.000Z"
+    },
+    {
+      "id": "ap_h_2a3a1b3e8c8a2c",
+      "clinicId": "c_dentaprime",
+      "code": "105002",
+      "patientId": "pt_3",
+      "patientName": "Selin Aksoy",
+      "patientPhone": "5423319904",
+      "staffId": "st_zeynep",
+      "unit": 2,
+      "procedureIds": [
+        "pr_3"
+      ],
+      "procedureNames": [
+        "Kompozit Estetik Dolgu"
+      ],
+      "date": "2026-07-11",
+      "startMin": 660,
+      "duration": 45,
+      "price": 3200,
+      "status": "completed",
+      "source": "clinic",
+      "complaint": "",
+      "createdAt": "2026-07-11T09:00:00.000Z"
+    },
+    {
+      "id": "ap_h_1f229adeca7c3b",
+      "clinicId": "c_dentaprime",
+      "code": "105003",
+      "patientId": "pt_4",
+      "patientName": "Caner Yıldız",
+      "patientPhone": "5384457712",
+      "staffId": "st_emre",
+      "unit": 3,
+      "procedureIds": [
+        "pr_4"
+      ],
+      "procedureNames": [
+        "Kanal Tedavisi (Endodonti)"
+      ],
+      "date": "2026-07-08",
+      "startMin": 720,
+      "duration": 60,
+      "price": 6500,
+      "status": "completed",
+      "source": "clinic",
+      "complaint": "",
+      "createdAt": "2026-07-08T09:00:00.000Z"
+    },
+    {
+      "id": "ap_h_1e4637b256b430",
+      "clinicId": "c_dentaprime",
+      "code": "105004",
+      "patientId": "pt_5",
+      "patientName": "Zehra Koç",
+      "patientPhone": "5369012234",
+      "staffId": "st_kerem",
+      "unit": 1,
+      "procedureIds": [
+        "pr_6"
+      ],
+      "procedureNames": [
+        "Titanyum Dental İmplant"
+      ],
+      "date": "2026-07-05",
+      "startMin": 780,
+      "duration": 60,
+      "price": 24000,
+      "status": "completed",
+      "source": "clinic",
+      "complaint": "",
+      "createdAt": "2026-07-05T09:00:00.000Z"
+    },
+    {
+      "id": "ap_h_d499bdd495e779",
+      "clinicId": "c_dentaprime",
+      "code": "105005",
+      "patientId": "pt_1",
+      "patientName": "Ayşe Demirci",
+      "patientPhone": "5327894512",
+      "staffId": "st_zeynep",
+      "unit": 2,
+      "procedureIds": [
+        "pr_1"
+      ],
+      "procedureNames": [
+        "İlk Muayene & Panoramik Röntgen"
+      ],
+      "date": "2026-07-02",
+      "startMin": 840,
+      "duration": 30,
+      "price": 1200,
+      "status": "completed",
+      "source": "online_portal",
+      "complaint": "",
+      "createdAt": "2026-07-02T09:00:00.000Z"
+    },
+    {
+      "id": "ap_h_f24701dd7eea5d",
+      "clinicId": "c_dentaprime",
+      "code": "105006",
+      "patientId": "pt_2",
+      "patientName": "Murat Karahan",
+      "patientPhone": "5356128890",
+      "staffId": "st_emre",
+      "unit": 3,
+      "procedureIds": [
+        "pr_2"
+      ],
+      "procedureNames": [
+        "Diş Taşı Temizliği (Detertraj)"
+      ],
+      "date": "2026-06-29",
+      "startMin": 540,
+      "duration": 30,
+      "price": 2400,
+      "status": "completed",
+      "source": "clinic",
+      "complaint": "",
+      "createdAt": "2026-06-29T09:00:00.000Z"
+    },
+    {
+      "id": "ap_h_8fe12eb68bf155",
+      "clinicId": "c_dentaprime",
+      "code": "105007",
+      "patientId": "pt_3",
+      "patientName": "Selin Aksoy",
+      "patientPhone": "5423319904",
+      "staffId": "st_kerem",
+      "unit": 1,
+      "procedureIds": [
+        "pr_3"
+      ],
+      "procedureNames": [
+        "Kompozit Estetik Dolgu"
+      ],
+      "date": "2026-06-26",
+      "startMin": 600,
+      "duration": 45,
+      "price": 3200,
+      "status": "completed",
+      "source": "clinic",
+      "complaint": "",
+      "createdAt": "2026-06-26T09:00:00.000Z"
+    },
+    {
+      "id": "ap_h_6d1274fa0d6d04",
+      "clinicId": "c_dentaprime",
+      "code": "104000",
+      "patientId": "pt_5",
+      "patientName": "Zehra Koç",
+      "patientPhone": "5369012234",
+      "staffId": "st_zeynep",
+      "unit": 2,
+      "procedureIds": [
+        "pr_6"
+      ],
+      "procedureNames": [
+        "Titanyum Dental İmplant"
+      ],
+      "date": "2026-08-16",
+      "startMin": 540,
+      "duration": 60,
+      "price": 24000,
+      "status": "completed",
+      "source": "online_portal",
+      "complaint": "",
+      "createdAt": "2026-08-16T09:00:00.000Z"
+    },
+    {
+      "id": "ap_h_627a40daa11f7a",
+      "clinicId": "c_dentaprime",
+      "code": "104001",
+      "patientId": "pt_1",
+      "patientName": "Ayşe Demirci",
+      "patientPhone": "5327894512",
+      "staffId": "st_emre",
+      "unit": 3,
+      "procedureIds": [
+        "pr_1"
+      ],
+      "procedureNames": [
+        "İlk Muayene & Panoramik Röntgen"
+      ],
+      "date": "2026-08-13",
+      "startMin": 600,
+      "duration": 30,
+      "price": 1200,
+      "status": "completed",
+      "source": "clinic",
+      "complaint": "",
+      "createdAt": "2026-08-13T09:00:00.000Z"
+    },
+    {
+      "id": "ap_h_db640a13b95870",
+      "clinicId": "c_dentaprime",
+      "code": "104002",
+      "patientId": "pt_2",
+      "patientName": "Murat Karahan",
+      "patientPhone": "5356128890",
+      "staffId": "st_kerem",
+      "unit": 1,
+      "procedureIds": [
+        "pr_2"
+      ],
+      "procedureNames": [
+        "Diş Taşı Temizliği (Detertraj)"
+      ],
+      "date": "2026-08-10",
+      "startMin": 660,
+      "duration": 30,
+      "price": 2400,
+      "status": "completed",
+      "source": "clinic",
+      "complaint": "",
+      "createdAt": "2026-08-10T09:00:00.000Z"
+    },
+    {
+      "id": "ap_h_7d763513aec2a4",
+      "clinicId": "c_dentaprime",
+      "code": "104003",
+      "patientId": "pt_3",
+      "patientName": "Selin Aksoy",
+      "patientPhone": "5423319904",
+      "staffId": "st_zeynep",
+      "unit": 2,
+      "procedureIds": [
+        "pr_3"
+      ],
+      "procedureNames": [
+        "Kompozit Estetik Dolgu"
+      ],
+      "date": "2026-08-07",
+      "startMin": 720,
+      "duration": 45,
+      "price": 3200,
+      "status": "completed",
+      "source": "clinic",
+      "complaint": "",
+      "createdAt": "2026-08-07T09:00:00.000Z"
+    },
+    {
+      "id": "ap_h_24b0424bc83d1a",
+      "clinicId": "c_dentaprime",
+      "code": "104004",
+      "patientId": "pt_4",
+      "patientName": "Caner Yıldız",
+      "patientPhone": "5384457712",
+      "staffId": "st_emre",
+      "unit": 3,
+      "procedureIds": [
+        "pr_4"
+      ],
+      "procedureNames": [
+        "Kanal Tedavisi (Endodonti)"
+      ],
+      "date": "2026-08-04",
+      "startMin": 780,
+      "duration": 60,
+      "price": 6500,
+      "status": "completed",
+      "source": "clinic",
+      "complaint": "",
+      "createdAt": "2026-08-04T09:00:00.000Z"
+    },
+    {
+      "id": "ap_h_88469c4a47c1f4",
+      "clinicId": "c_dentaprime",
+      "code": "104005",
+      "patientId": "pt_5",
+      "patientName": "Zehra Koç",
+      "patientPhone": "5369012234",
+      "staffId": "st_kerem",
+      "unit": 1,
+      "procedureIds": [
+        "pr_6"
+      ],
+      "procedureNames": [
+        "Titanyum Dental İmplant"
+      ],
+      "date": "2026-08-01",
+      "startMin": 840,
+      "duration": 60,
+      "price": 24000,
+      "status": "completed",
+      "source": "online_portal",
+      "complaint": "",
+      "createdAt": "2026-08-01T09:00:00.000Z"
+    },
+    {
+      "id": "ap_h_1bc1eedafb99d9",
+      "clinicId": "c_dentaprime",
+      "code": "104006",
+      "patientId": "pt_1",
+      "patientName": "Ayşe Demirci",
+      "patientPhone": "5327894512",
+      "staffId": "st_zeynep",
+      "unit": 2,
+      "procedureIds": [
+        "pr_1"
+      ],
+      "procedureNames": [
+        "İlk Muayene & Panoramik Röntgen"
+      ],
+      "date": "2026-07-29",
+      "startMin": 540,
+      "duration": 30,
+      "price": 1200,
+      "status": "completed",
+      "source": "clinic",
+      "complaint": "",
+      "createdAt": "2026-07-29T09:00:00.000Z"
+    },
+    {
+      "id": "ap_h_c91b0a8d67ee1e",
+      "clinicId": "c_dentaprime",
+      "code": "104007",
+      "patientId": "pt_2",
+      "patientName": "Murat Karahan",
+      "patientPhone": "5356128890",
+      "staffId": "st_emre",
+      "unit": 3,
+      "procedureIds": [
+        "pr_2"
+      ],
+      "procedureNames": [
+        "Diş Taşı Temizliği (Detertraj)"
+      ],
+      "date": "2026-07-26",
+      "startMin": 600,
+      "duration": 30,
+      "price": 2400,
+      "status": "completed",
+      "source": "clinic",
+      "complaint": "",
+      "createdAt": "2026-07-26T09:00:00.000Z"
+    },
+    {
+      "id": "ap_h_4ebeff0fee17b6",
+      "clinicId": "c_dentaprime",
+      "code": "104008",
+      "patientId": "pt_3",
+      "patientName": "Selin Aksoy",
+      "patientPhone": "5423319904",
+      "staffId": "st_kerem",
+      "unit": 1,
+      "procedureIds": [
+        "pr_3"
+      ],
+      "procedureNames": [
+        "Kompozit Estetik Dolgu"
+      ],
+      "date": "2026-07-23",
+      "startMin": 660,
+      "duration": 45,
+      "price": 3200,
+      "status": "completed",
+      "source": "clinic",
+      "complaint": "",
+      "createdAt": "2026-07-23T09:00:00.000Z"
+    },
+    {
+      "id": "ap_h_6ced19deb9f0ef",
+      "clinicId": "c_dentaprime",
+      "code": "104009",
+      "patientId": "pt_4",
+      "patientName": "Caner Yıldız",
+      "patientPhone": "5384457712",
+      "staffId": "st_zeynep",
+      "unit": 2,
+      "procedureIds": [
+        "pr_4"
+      ],
+      "procedureNames": [
+        "Kanal Tedavisi (Endodonti)"
+      ],
+      "date": "2026-07-20",
+      "startMin": 720,
+      "duration": 60,
+      "price": 6500,
+      "status": "completed",
+      "source": "clinic",
+      "complaint": "",
+      "createdAt": "2026-07-20T09:00:00.000Z"
+    },
+    {
+      "id": "ap_h_c42e1436205b92",
+      "clinicId": "c_dentaprime",
+      "code": "103000",
+      "patientId": "pt_4",
+      "patientName": "Caner Yıldız",
+      "patientPhone": "5384457712",
+      "staffId": "st_kerem",
+      "unit": 1,
+      "procedureIds": [
+        "pr_4"
+      ],
+      "procedureNames": [
+        "Kanal Tedavisi (Endodonti)"
+      ],
+      "date": "2026-09-15",
+      "startMin": 540,
+      "duration": 60,
+      "price": 6500,
+      "status": "completed",
+      "source": "online_portal",
+      "complaint": "",
+      "createdAt": "2026-09-15T09:00:00.000Z"
+    },
+    {
+      "id": "ap_h_006b7dbd97890a",
+      "clinicId": "c_dentaprime",
+      "code": "103001",
+      "patientId": "pt_5",
+      "patientName": "Zehra Koç",
+      "patientPhone": "5369012234",
+      "staffId": "st_zeynep",
+      "unit": 2,
+      "procedureIds": [
+        "pr_6"
+      ],
+      "procedureNames": [
+        "Titanyum Dental İmplant"
+      ],
+      "date": "2026-09-12",
+      "startMin": 600,
+      "duration": 60,
+      "price": 24000,
+      "status": "completed",
+      "source": "clinic",
+      "complaint": "",
+      "createdAt": "2026-09-12T09:00:00.000Z"
+    },
+    {
+      "id": "ap_h_a2e793f587fc94",
+      "clinicId": "c_dentaprime",
+      "code": "103002",
+      "patientId": "pt_1",
+      "patientName": "Ayşe Demirci",
+      "patientPhone": "5327894512",
+      "staffId": "st_emre",
+      "unit": 3,
+      "procedureIds": [
+        "pr_1"
+      ],
+      "procedureNames": [
+        "İlk Muayene & Panoramik Röntgen"
+      ],
+      "date": "2026-09-09",
+      "startMin": 660,
+      "duration": 30,
+      "price": 1200,
+      "status": "completed",
+      "source": "clinic",
+      "complaint": "",
+      "createdAt": "2026-09-09T09:00:00.000Z"
+    },
+    {
+      "id": "ap_h_45a63d5bad4539",
+      "clinicId": "c_dentaprime",
+      "code": "103003",
+      "patientId": "pt_2",
+      "patientName": "Murat Karahan",
+      "patientPhone": "5356128890",
+      "staffId": "st_kerem",
+      "unit": 1,
+      "procedureIds": [
+        "pr_2"
+      ],
+      "procedureNames": [
+        "Diş Taşı Temizliği (Detertraj)"
+      ],
+      "date": "2026-09-06",
+      "startMin": 720,
+      "duration": 30,
+      "price": 2400,
+      "status": "completed",
+      "source": "clinic",
+      "complaint": "",
+      "createdAt": "2026-09-06T09:00:00.000Z"
+    },
+    {
+      "id": "ap_h_9a23b3352a891d",
+      "clinicId": "c_dentaprime",
+      "code": "103004",
+      "patientId": "pt_3",
+      "patientName": "Selin Aksoy",
+      "patientPhone": "5423319904",
+      "staffId": "st_zeynep",
+      "unit": 2,
+      "procedureIds": [
+        "pr_3"
+      ],
+      "procedureNames": [
+        "Kompozit Estetik Dolgu"
+      ],
+      "date": "2026-09-03",
+      "startMin": 780,
+      "duration": 45,
+      "price": 3200,
+      "status": "completed",
+      "source": "clinic",
+      "complaint": "",
+      "createdAt": "2026-09-03T09:00:00.000Z"
+    },
+    {
+      "id": "ap_h_58c59054a03e4f",
+      "clinicId": "c_dentaprime",
+      "code": "103005",
+      "patientId": "pt_4",
+      "patientName": "Caner Yıldız",
+      "patientPhone": "5384457712",
+      "staffId": "st_emre",
+      "unit": 3,
+      "procedureIds": [
+        "pr_4"
+      ],
+      "procedureNames": [
+        "Kanal Tedavisi (Endodonti)"
+      ],
+      "date": "2026-08-31",
+      "startMin": 840,
+      "duration": 60,
+      "price": 6500,
+      "status": "completed",
+      "source": "online_portal",
+      "complaint": "",
+      "createdAt": "2026-08-31T09:00:00.000Z"
+    },
+    {
+      "id": "ap_h_db4b87811d221a",
+      "clinicId": "c_dentaprime",
+      "code": "103006",
+      "patientId": "pt_5",
+      "patientName": "Zehra Koç",
+      "patientPhone": "5369012234",
+      "staffId": "st_kerem",
+      "unit": 1,
+      "procedureIds": [
+        "pr_6"
+      ],
+      "procedureNames": [
+        "Titanyum Dental İmplant"
+      ],
+      "date": "2026-08-28",
+      "startMin": 540,
+      "duration": 60,
+      "price": 24000,
+      "status": "completed",
+      "source": "clinic",
+      "complaint": "",
+      "createdAt": "2026-08-28T09:00:00.000Z"
+    },
+    {
+      "id": "ap_h_9b32f26f16651d",
+      "clinicId": "c_dentaprime",
+      "code": "103007",
+      "patientId": "pt_1",
+      "patientName": "Ayşe Demirci",
+      "patientPhone": "5327894512",
+      "staffId": "st_zeynep",
+      "unit": 2,
+      "procedureIds": [
+        "pr_1"
+      ],
+      "procedureNames": [
+        "İlk Muayene & Panoramik Röntgen"
+      ],
+      "date": "2026-08-25",
+      "startMin": 600,
+      "duration": 30,
+      "price": 1200,
+      "status": "completed",
+      "source": "clinic",
+      "complaint": "",
+      "createdAt": "2026-08-25T09:00:00.000Z"
+    },
+    {
+      "id": "ap_h_347dc5c0be4671",
+      "clinicId": "c_dentaprime",
+      "code": "103008",
+      "patientId": "pt_2",
+      "patientName": "Murat Karahan",
+      "patientPhone": "5356128890",
+      "staffId": "st_emre",
+      "unit": 3,
+      "procedureIds": [
+        "pr_2"
+      ],
+      "procedureNames": [
+        "Diş Taşı Temizliği (Detertraj)"
+      ],
+      "date": "2026-08-22",
+      "startMin": 660,
+      "duration": 30,
+      "price": 2400,
+      "status": "completed",
+      "source": "clinic",
+      "complaint": "",
+      "createdAt": "2026-08-22T09:00:00.000Z"
+    },
+    {
+      "id": "ap_h_1d1a4e4be9d716",
+      "clinicId": "c_dentaprime",
+      "code": "103009",
+      "patientId": "pt_3",
+      "patientName": "Selin Aksoy",
+      "patientPhone": "5423319904",
+      "staffId": "st_kerem",
+      "unit": 1,
+      "procedureIds": [
+        "pr_3"
+      ],
+      "procedureNames": [
+        "Kompozit Estetik Dolgu"
+      ],
+      "date": "2026-08-19",
+      "startMin": 720,
+      "duration": 45,
+      "price": 3200,
+      "status": "completed",
+      "source": "clinic",
+      "complaint": "",
+      "createdAt": "2026-08-19T09:00:00.000Z"
+    },
+    {
+      "id": "ap_h_5e03d54b40d722",
+      "clinicId": "c_dentaprime",
+      "code": "103010",
+      "patientId": "pt_4",
+      "patientName": "Caner Yıldız",
+      "patientPhone": "5384457712",
+      "staffId": "st_zeynep",
+      "unit": 2,
+      "procedureIds": [
+        "pr_4"
+      ],
+      "procedureNames": [
+        "Kanal Tedavisi (Endodonti)"
+      ],
+      "date": "2026-08-16",
+      "startMin": 780,
+      "duration": 60,
+      "price": 6500,
+      "status": "completed",
+      "source": "online_portal",
+      "complaint": "",
+      "createdAt": "2026-08-16T09:00:00.000Z"
+    },
+    {
+      "id": "ap_h_1019e51779e66e",
+      "clinicId": "c_dentaprime",
+      "code": "103011",
+      "patientId": "pt_5",
+      "patientName": "Zehra Koç",
+      "patientPhone": "5369012234",
+      "staffId": "st_emre",
+      "unit": 3,
+      "procedureIds": [
+        "pr_6"
+      ],
+      "procedureNames": [
+        "Titanyum Dental İmplant"
+      ],
+      "date": "2026-08-13",
+      "startMin": 840,
+      "duration": 60,
+      "price": 24000,
+      "status": "completed",
+      "source": "clinic",
+      "complaint": "",
+      "createdAt": "2026-08-13T09:00:00.000Z"
+    },
+    {
+      "id": "ap_h_00fcca2472c09f",
+      "clinicId": "c_dentaprime",
+      "code": "102000",
+      "patientId": "pt_3",
+      "patientName": "Selin Aksoy",
+      "patientPhone": "5423319904",
+      "staffId": "st_emre",
+      "unit": 3,
+      "procedureIds": [
+        "pr_3"
+      ],
+      "procedureNames": [
+        "Kompozit Estetik Dolgu"
+      ],
+      "date": "2026-10-15",
+      "startMin": 540,
+      "duration": 45,
+      "price": 3200,
+      "status": "completed",
+      "source": "online_portal",
+      "complaint": "",
+      "createdAt": "2026-10-15T09:00:00.000Z"
+    },
+    {
+      "id": "ap_h_82fbaac2b9c177",
+      "clinicId": "c_dentaprime",
+      "code": "102001",
+      "patientId": "pt_4",
+      "patientName": "Caner Yıldız",
+      "patientPhone": "5384457712",
+      "staffId": "st_kerem",
+      "unit": 1,
+      "procedureIds": [
+        "pr_4"
+      ],
+      "procedureNames": [
+        "Kanal Tedavisi (Endodonti)"
+      ],
+      "date": "2026-10-12",
+      "startMin": 600,
+      "duration": 60,
+      "price": 6500,
+      "status": "completed",
+      "source": "clinic",
+      "complaint": "",
+      "createdAt": "2026-10-12T09:00:00.000Z"
+    },
+    {
+      "id": "ap_h_eb018df5e8fcaf",
+      "clinicId": "c_dentaprime",
+      "code": "102002",
+      "patientId": "pt_5",
+      "patientName": "Zehra Koç",
+      "patientPhone": "5369012234",
+      "staffId": "st_zeynep",
+      "unit": 2,
+      "procedureIds": [
+        "pr_6"
+      ],
+      "procedureNames": [
+        "Titanyum Dental İmplant"
+      ],
+      "date": "2026-10-09",
+      "startMin": 660,
+      "duration": 60,
+      "price": 24000,
+      "status": "completed",
+      "source": "clinic",
+      "complaint": "",
+      "createdAt": "2026-10-09T09:00:00.000Z"
+    },
+    {
+      "id": "ap_h_6e6ad425eb0ec8",
+      "clinicId": "c_dentaprime",
+      "code": "102003",
+      "patientId": "pt_1",
+      "patientName": "Ayşe Demirci",
+      "patientPhone": "5327894512",
+      "staffId": "st_emre",
+      "unit": 3,
+      "procedureIds": [
+        "pr_1"
+      ],
+      "procedureNames": [
+        "İlk Muayene & Panoramik Röntgen"
+      ],
+      "date": "2026-10-06",
+      "startMin": 720,
+      "duration": 30,
+      "price": 1200,
+      "status": "completed",
+      "source": "clinic",
+      "complaint": "",
+      "createdAt": "2026-10-06T09:00:00.000Z"
+    },
+    {
+      "id": "ap_h_1447a341915af9",
+      "clinicId": "c_dentaprime",
+      "code": "102004",
+      "patientId": "pt_2",
+      "patientName": "Murat Karahan",
+      "patientPhone": "5356128890",
+      "staffId": "st_kerem",
+      "unit": 1,
+      "procedureIds": [
+        "pr_2"
+      ],
+      "procedureNames": [
+        "Diş Taşı Temizliği (Detertraj)"
+      ],
+      "date": "2026-10-03",
+      "startMin": 780,
+      "duration": 30,
+      "price": 2400,
+      "status": "completed",
+      "source": "clinic",
+      "complaint": "",
+      "createdAt": "2026-10-03T09:00:00.000Z"
+    },
+    {
+      "id": "ap_h_a4de622510aed9",
+      "clinicId": "c_dentaprime",
+      "code": "102005",
+      "patientId": "pt_3",
+      "patientName": "Selin Aksoy",
+      "patientPhone": "5423319904",
+      "staffId": "st_zeynep",
+      "unit": 2,
+      "procedureIds": [
+        "pr_3"
+      ],
+      "procedureNames": [
+        "Kompozit Estetik Dolgu"
+      ],
+      "date": "2026-09-30",
+      "startMin": 840,
+      "duration": 45,
+      "price": 3200,
+      "status": "completed",
+      "source": "online_portal",
+      "complaint": "",
+      "createdAt": "2026-09-30T09:00:00.000Z"
+    },
+    {
+      "id": "ap_h_e1ed4208574def",
+      "clinicId": "c_dentaprime",
+      "code": "102006",
+      "patientId": "pt_4",
+      "patientName": "Caner Yıldız",
+      "patientPhone": "5384457712",
+      "staffId": "st_emre",
+      "unit": 3,
+      "procedureIds": [
+        "pr_4"
+      ],
+      "procedureNames": [
+        "Kanal Tedavisi (Endodonti)"
+      ],
+      "date": "2026-09-27",
+      "startMin": 540,
+      "duration": 60,
+      "price": 6500,
+      "status": "completed",
+      "source": "clinic",
+      "complaint": "",
+      "createdAt": "2026-09-27T09:00:00.000Z"
+    },
+    {
+      "id": "ap_h_eb5fb087f46fe7",
+      "clinicId": "c_dentaprime",
+      "code": "102007",
+      "patientId": "pt_5",
+      "patientName": "Zehra Koç",
+      "patientPhone": "5369012234",
+      "staffId": "st_kerem",
+      "unit": 1,
+      "procedureIds": [
+        "pr_6"
+      ],
+      "procedureNames": [
+        "Titanyum Dental İmplant"
+      ],
+      "date": "2026-09-24",
+      "startMin": 600,
+      "duration": 60,
+      "price": 24000,
+      "status": "completed",
+      "source": "clinic",
+      "complaint": "",
+      "createdAt": "2026-09-24T09:00:00.000Z"
+    },
+    {
+      "id": "ap_h_f7562f3702b24d",
+      "clinicId": "c_dentaprime",
+      "code": "102008",
+      "patientId": "pt_1",
+      "patientName": "Ayşe Demirci",
+      "patientPhone": "5327894512",
+      "staffId": "st_zeynep",
+      "unit": 2,
+      "procedureIds": [
+        "pr_1"
+      ],
+      "procedureNames": [
+        "İlk Muayene & Panoramik Röntgen"
+      ],
+      "date": "2026-09-21",
+      "startMin": 660,
+      "duration": 30,
+      "price": 1200,
+      "status": "completed",
+      "source": "clinic",
+      "complaint": "",
+      "createdAt": "2026-09-21T09:00:00.000Z"
+    },
+    {
+      "id": "ap_h_4839464f0805bb",
+      "clinicId": "c_dentaprime",
+      "code": "102009",
+      "patientId": "pt_2",
+      "patientName": "Murat Karahan",
+      "patientPhone": "5356128890",
+      "staffId": "st_emre",
+      "unit": 3,
+      "procedureIds": [
+        "pr_2"
+      ],
+      "procedureNames": [
+        "Diş Taşı Temizliği (Detertraj)"
+      ],
+      "date": "2026-09-18",
+      "startMin": 720,
+      "duration": 30,
+      "price": 2400,
+      "status": "completed",
+      "source": "clinic",
+      "complaint": "",
+      "createdAt": "2026-09-18T09:00:00.000Z"
+    },
+    {
+      "id": "ap_h_e936054d798fe9",
+      "clinicId": "c_dentaprime",
+      "code": "102010",
+      "patientId": "pt_3",
+      "patientName": "Selin Aksoy",
+      "patientPhone": "5423319904",
+      "staffId": "st_kerem",
+      "unit": 1,
+      "procedureIds": [
+        "pr_3"
+      ],
+      "procedureNames": [
+        "Kompozit Estetik Dolgu"
+      ],
+      "date": "2026-09-15",
+      "startMin": 780,
+      "duration": 45,
+      "price": 3200,
+      "status": "completed",
+      "source": "online_portal",
+      "complaint": "",
+      "createdAt": "2026-09-15T09:00:00.000Z"
+    },
+    {
+      "id": "ap_h_0db90fda46fcde",
+      "clinicId": "c_dentaprime",
+      "code": "102011",
+      "patientId": "pt_4",
+      "patientName": "Caner Yıldız",
+      "patientPhone": "5384457712",
+      "staffId": "st_zeynep",
+      "unit": 2,
+      "procedureIds": [
+        "pr_4"
+      ],
+      "procedureNames": [
+        "Kanal Tedavisi (Endodonti)"
+      ],
+      "date": "2026-09-12",
+      "startMin": 840,
+      "duration": 60,
+      "price": 6500,
+      "status": "completed",
+      "source": "clinic",
+      "complaint": "",
+      "createdAt": "2026-09-12T09:00:00.000Z"
+    },
+    {
+      "id": "ap_h_b9ae821a62f6fd",
+      "clinicId": "c_dentaprime",
+      "code": "102012",
+      "patientId": "pt_5",
+      "patientName": "Zehra Koç",
+      "patientPhone": "5369012234",
+      "staffId": "st_emre",
+      "unit": 3,
+      "procedureIds": [
+        "pr_6"
+      ],
+      "procedureNames": [
+        "Titanyum Dental İmplant"
+      ],
+      "date": "2026-09-09",
+      "startMin": 540,
+      "duration": 60,
+      "price": 24000,
+      "status": "completed",
+      "source": "clinic",
+      "complaint": "",
+      "createdAt": "2026-09-09T09:00:00.000Z"
+    },
+    {
+      "id": "ap_h_fe1b124f6218a8",
+      "clinicId": "c_dentaprime",
+      "code": "102013",
+      "patientId": "pt_1",
+      "patientName": "Ayşe Demirci",
+      "patientPhone": "5327894512",
+      "staffId": "st_kerem",
+      "unit": 1,
+      "procedureIds": [
+        "pr_1"
+      ],
+      "procedureNames": [
+        "İlk Muayene & Panoramik Röntgen"
+      ],
+      "date": "2026-09-06",
+      "startMin": 600,
+      "duration": 30,
+      "price": 1200,
+      "status": "completed",
+      "source": "clinic",
+      "complaint": "",
+      "createdAt": "2026-09-06T09:00:00.000Z"
+    },
+    {
+      "id": "ap_h_de2921df1772a0",
+      "clinicId": "c_dentaprime",
+      "code": "101000",
+      "patientId": "pt_2",
+      "patientName": "Murat Karahan",
+      "patientPhone": "5356128890",
+      "staffId": "st_zeynep",
+      "unit": 2,
+      "procedureIds": [
+        "pr_2"
+      ],
+      "procedureNames": [
+        "Diş Taşı Temizliği (Detertraj)"
+      ],
+      "date": "2026-11-14",
+      "startMin": 540,
+      "duration": 30,
+      "price": 2400,
+      "status": "completed",
+      "source": "online_portal",
+      "complaint": "",
+      "createdAt": "2026-11-14T09:00:00.000Z"
+    },
+    {
+      "id": "ap_h_2d57b1c0b27c79",
+      "clinicId": "c_dentaprime",
+      "code": "101001",
+      "patientId": "pt_3",
+      "patientName": "Selin Aksoy",
+      "patientPhone": "5423319904",
+      "staffId": "st_emre",
+      "unit": 3,
+      "procedureIds": [
+        "pr_3"
+      ],
+      "procedureNames": [
+        "Kompozit Estetik Dolgu"
+      ],
+      "date": "2026-11-11",
+      "startMin": 600,
+      "duration": 45,
+      "price": 3200,
+      "status": "completed",
+      "source": "clinic",
+      "complaint": "",
+      "createdAt": "2026-11-11T09:00:00.000Z"
+    },
+    {
+      "id": "ap_h_09486fec29be5f",
+      "clinicId": "c_dentaprime",
+      "code": "101002",
+      "patientId": "pt_4",
+      "patientName": "Caner Yıldız",
+      "patientPhone": "5384457712",
+      "staffId": "st_kerem",
+      "unit": 1,
+      "procedureIds": [
+        "pr_4"
+      ],
+      "procedureNames": [
+        "Kanal Tedavisi (Endodonti)"
+      ],
+      "date": "2026-11-08",
+      "startMin": 660,
+      "duration": 60,
+      "price": 6500,
+      "status": "completed",
+      "source": "clinic",
+      "complaint": "",
+      "createdAt": "2026-11-08T09:00:00.000Z"
+    },
+    {
+      "id": "ap_h_47054c0d61bb7c",
+      "clinicId": "c_dentaprime",
+      "code": "101003",
+      "patientId": "pt_5",
+      "patientName": "Zehra Koç",
+      "patientPhone": "5369012234",
+      "staffId": "st_zeynep",
+      "unit": 2,
+      "procedureIds": [
+        "pr_6"
+      ],
+      "procedureNames": [
+        "Titanyum Dental İmplant"
+      ],
+      "date": "2026-11-05",
+      "startMin": 720,
+      "duration": 60,
+      "price": 24000,
+      "status": "completed",
+      "source": "clinic",
+      "complaint": "",
+      "createdAt": "2026-11-05T09:00:00.000Z"
+    },
+    {
+      "id": "ap_h_e967149fb99de3",
+      "clinicId": "c_dentaprime",
+      "code": "101004",
+      "patientId": "pt_1",
+      "patientName": "Ayşe Demirci",
+      "patientPhone": "5327894512",
+      "staffId": "st_emre",
+      "unit": 3,
+      "procedureIds": [
+        "pr_1"
+      ],
+      "procedureNames": [
+        "İlk Muayene & Panoramik Röntgen"
+      ],
+      "date": "2026-11-02",
+      "startMin": 780,
+      "duration": 30,
+      "price": 1200,
+      "status": "completed",
+      "source": "clinic",
+      "complaint": "",
+      "createdAt": "2026-11-02T09:00:00.000Z"
+    },
+    {
+      "id": "ap_h_44f86da637732d",
+      "clinicId": "c_dentaprime",
+      "code": "101005",
+      "patientId": "pt_2",
+      "patientName": "Murat Karahan",
+      "patientPhone": "5356128890",
+      "staffId": "st_kerem",
+      "unit": 1,
+      "procedureIds": [
+        "pr_2"
+      ],
+      "procedureNames": [
+        "Diş Taşı Temizliği (Detertraj)"
+      ],
+      "date": "2026-10-30",
+      "startMin": 840,
+      "duration": 30,
+      "price": 2400,
+      "status": "completed",
+      "source": "online_portal",
+      "complaint": "",
+      "createdAt": "2026-10-30T09:00:00.000Z"
+    },
+    {
+      "id": "ap_h_130cf7ab862e02",
+      "clinicId": "c_dentaprime",
+      "code": "101006",
+      "patientId": "pt_3",
+      "patientName": "Selin Aksoy",
+      "patientPhone": "5423319904",
+      "staffId": "st_zeynep",
+      "unit": 2,
+      "procedureIds": [
+        "pr_3"
+      ],
+      "procedureNames": [
+        "Kompozit Estetik Dolgu"
+      ],
+      "date": "2026-10-27",
+      "startMin": 540,
+      "duration": 45,
+      "price": 3200,
+      "status": "completed",
+      "source": "clinic",
+      "complaint": "",
+      "createdAt": "2026-10-27T09:00:00.000Z"
+    },
+    {
+      "id": "ap_h_2af2c04ff918a4",
+      "clinicId": "c_dentaprime",
+      "code": "101007",
+      "patientId": "pt_4",
+      "patientName": "Caner Yıldız",
+      "patientPhone": "5384457712",
+      "staffId": "st_emre",
+      "unit": 3,
+      "procedureIds": [
+        "pr_4"
+      ],
+      "procedureNames": [
+        "Kanal Tedavisi (Endodonti)"
+      ],
+      "date": "2026-10-24",
+      "startMin": 600,
+      "duration": 60,
+      "price": 6500,
+      "status": "completed",
+      "source": "clinic",
+      "complaint": "",
+      "createdAt": "2026-10-24T09:00:00.000Z"
+    },
+    {
+      "id": "ap_h_eb284e06d180ea",
+      "clinicId": "c_dentaprime",
+      "code": "101008",
+      "patientId": "pt_5",
+      "patientName": "Zehra Koç",
+      "patientPhone": "5369012234",
+      "staffId": "st_kerem",
+      "unit": 1,
+      "procedureIds": [
+        "pr_6"
+      ],
+      "procedureNames": [
+        "Titanyum Dental İmplant"
+      ],
+      "date": "2026-10-21",
+      "startMin": 660,
+      "duration": 60,
+      "price": 24000,
+      "status": "completed",
+      "source": "clinic",
+      "complaint": "",
+      "createdAt": "2026-10-21T09:00:00.000Z"
+    },
+    {
+      "id": "ap_h_5958c8f923fc0c",
+      "clinicId": "c_dentaprime",
+      "code": "101009",
+      "patientId": "pt_1",
+      "patientName": "Ayşe Demirci",
+      "patientPhone": "5327894512",
+      "staffId": "st_zeynep",
+      "unit": 2,
+      "procedureIds": [
+        "pr_1"
+      ],
+      "procedureNames": [
+        "İlk Muayene & Panoramik Röntgen"
+      ],
+      "date": "2026-10-18",
+      "startMin": 720,
+      "duration": 30,
+      "price": 1200,
+      "status": "completed",
+      "source": "clinic",
+      "complaint": "",
+      "createdAt": "2026-10-18T09:00:00.000Z"
+    },
+    {
+      "id": "ap_h_fb73f26e57e99d",
+      "clinicId": "c_dentaprime",
+      "code": "101010",
+      "patientId": "pt_2",
+      "patientName": "Murat Karahan",
+      "patientPhone": "5356128890",
+      "staffId": "st_emre",
+      "unit": 3,
+      "procedureIds": [
+        "pr_2"
+      ],
+      "procedureNames": [
+        "Diş Taşı Temizliği (Detertraj)"
+      ],
+      "date": "2026-10-15",
+      "startMin": 780,
+      "duration": 30,
+      "price": 2400,
+      "status": "completed",
+      "source": "online_portal",
+      "complaint": "",
+      "createdAt": "2026-10-15T09:00:00.000Z"
+    },
+    {
+      "id": "ap_h_4a77c698724d32",
+      "clinicId": "c_dentaprime",
+      "code": "101011",
+      "patientId": "pt_3",
+      "patientName": "Selin Aksoy",
+      "patientPhone": "5423319904",
+      "staffId": "st_kerem",
+      "unit": 1,
+      "procedureIds": [
+        "pr_3"
+      ],
+      "procedureNames": [
+        "Kompozit Estetik Dolgu"
+      ],
+      "date": "2026-10-12",
+      "startMin": 840,
+      "duration": 45,
+      "price": 3200,
+      "status": "completed",
+      "source": "clinic",
+      "complaint": "",
+      "createdAt": "2026-10-12T09:00:00.000Z"
+    },
+    {
+      "id": "ap_h_e10f2962b08072",
+      "clinicId": "c_dentaprime",
+      "code": "101012",
+      "patientId": "pt_4",
+      "patientName": "Caner Yıldız",
+      "patientPhone": "5384457712",
+      "staffId": "st_zeynep",
+      "unit": 2,
+      "procedureIds": [
+        "pr_4"
+      ],
+      "procedureNames": [
+        "Kanal Tedavisi (Endodonti)"
+      ],
+      "date": "2026-10-09",
+      "startMin": 540,
+      "duration": 60,
+      "price": 6500,
+      "status": "completed",
+      "source": "clinic",
+      "complaint": "",
+      "createdAt": "2026-10-09T09:00:00.000Z"
+    },
+    {
+      "id": "ap_h_c186e610363ce0",
+      "clinicId": "c_dentaprime",
+      "code": "101013",
+      "patientId": "pt_5",
+      "patientName": "Zehra Koç",
+      "patientPhone": "5369012234",
+      "staffId": "st_emre",
+      "unit": 3,
+      "procedureIds": [
+        "pr_6"
+      ],
+      "procedureNames": [
+        "Titanyum Dental İmplant"
+      ],
+      "date": "2026-10-06",
+      "startMin": 600,
+      "duration": 60,
+      "price": 24000,
+      "status": "completed",
+      "source": "clinic",
+      "complaint": "",
+      "createdAt": "2026-10-06T09:00:00.000Z"
+    },
+    {
+      "id": "ap_h_7b4d2f7611d9c7",
+      "clinicId": "c_dentaprime",
+      "code": "101014",
+      "patientId": "pt_1",
+      "patientName": "Ayşe Demirci",
+      "patientPhone": "5327894512",
+      "staffId": "st_kerem",
+      "unit": 1,
+      "procedureIds": [
+        "pr_1"
+      ],
+      "procedureNames": [
+        "İlk Muayene & Panoramik Röntgen"
+      ],
+      "date": "2026-10-03",
+      "startMin": 660,
+      "duration": 30,
+      "price": 1200,
+      "status": "completed",
+      "source": "clinic",
+      "complaint": "",
+      "createdAt": "2026-10-03T09:00:00.000Z"
+    },
+    {
+      "id": "ap_h_4080ee7a35a3ab",
+      "clinicId": "c_dentaprime",
+      "code": "101015",
+      "patientId": "pt_2",
+      "patientName": "Murat Karahan",
+      "patientPhone": "5356128890",
+      "staffId": "st_zeynep",
+      "unit": 2,
+      "procedureIds": [
+        "pr_2"
+      ],
+      "procedureNames": [
+        "Diş Taşı Temizliği (Detertraj)"
+      ],
+      "date": "2026-09-30",
+      "startMin": 720,
+      "duration": 30,
+      "price": 2400,
+      "status": "completed",
+      "source": "online_portal",
+      "complaint": "",
+      "createdAt": "2026-09-30T09:00:00.000Z"
+    },
+    {
+      "id": "ap_h_15248aa8906a55",
+      "clinicId": "c_dentaprime",
+      "code": "100000",
+      "patientId": "pt_1",
+      "patientName": "Ayşe Demirci",
+      "patientPhone": "5327894512",
+      "staffId": "st_kerem",
+      "unit": 1,
+      "procedureIds": [
+        "pr_1"
+      ],
+      "procedureNames": [
+        "İlk Muayene & Panoramik Röntgen"
+      ],
+      "date": "2026-12-14",
+      "startMin": 540,
+      "duration": 30,
+      "price": 1200,
+      "status": "completed",
+      "source": "online_portal",
+      "complaint": "",
+      "createdAt": "2026-12-14T09:00:00.000Z"
+    },
+    {
+      "id": "ap_h_a52fb37cca2aa7",
+      "clinicId": "c_dentaprime",
+      "code": "100001",
+      "patientId": "pt_2",
+      "patientName": "Murat Karahan",
+      "patientPhone": "5356128890",
+      "staffId": "st_zeynep",
+      "unit": 2,
+      "procedureIds": [
+        "pr_2"
+      ],
+      "procedureNames": [
+        "Diş Taşı Temizliği (Detertraj)"
+      ],
+      "date": "2026-12-11",
+      "startMin": 600,
+      "duration": 30,
+      "price": 2400,
+      "status": "completed",
+      "source": "clinic",
+      "complaint": "",
+      "createdAt": "2026-12-11T09:00:00.000Z"
+    },
+    {
+      "id": "ap_h_374c58d1f01146",
+      "clinicId": "c_dentaprime",
+      "code": "100002",
+      "patientId": "pt_3",
+      "patientName": "Selin Aksoy",
+      "patientPhone": "5423319904",
+      "staffId": "st_emre",
+      "unit": 3,
+      "procedureIds": [
+        "pr_3"
+      ],
+      "procedureNames": [
+        "Kompozit Estetik Dolgu"
+      ],
+      "date": "2026-12-08",
+      "startMin": 660,
+      "duration": 45,
+      "price": 3200,
+      "status": "completed",
+      "source": "clinic",
+      "complaint": "",
+      "createdAt": "2026-12-08T09:00:00.000Z"
+    },
+    {
+      "id": "ap_h_033e8deecac22b",
+      "clinicId": "c_dentaprime",
+      "code": "100003",
+      "patientId": "pt_4",
+      "patientName": "Caner Yıldız",
+      "patientPhone": "5384457712",
+      "staffId": "st_kerem",
+      "unit": 1,
+      "procedureIds": [
+        "pr_4"
+      ],
+      "procedureNames": [
+        "Kanal Tedavisi (Endodonti)"
+      ],
+      "date": "2026-12-05",
+      "startMin": 720,
+      "duration": 60,
+      "price": 6500,
+      "status": "completed",
+      "source": "clinic",
+      "complaint": "",
+      "createdAt": "2026-12-05T09:00:00.000Z"
+    },
+    {
+      "id": "ap_h_3cce3859a16865",
+      "clinicId": "c_dentaprime",
+      "code": "100004",
+      "patientId": "pt_5",
+      "patientName": "Zehra Koç",
+      "patientPhone": "5369012234",
+      "staffId": "st_zeynep",
+      "unit": 2,
+      "procedureIds": [
+        "pr_6"
+      ],
+      "procedureNames": [
+        "Titanyum Dental İmplant"
+      ],
+      "date": "2026-12-02",
+      "startMin": 780,
+      "duration": 60,
+      "price": 24000,
+      "status": "completed",
+      "source": "clinic",
+      "complaint": "",
+      "createdAt": "2026-12-02T09:00:00.000Z"
+    },
+    {
+      "id": "ap_h_1d604e9f24468a",
+      "clinicId": "c_dentaprime",
+      "code": "100005",
+      "patientId": "pt_1",
+      "patientName": "Ayşe Demirci",
+      "patientPhone": "5327894512",
+      "staffId": "st_emre",
+      "unit": 3,
+      "procedureIds": [
+        "pr_1"
+      ],
+      "procedureNames": [
+        "İlk Muayene & Panoramik Röntgen"
+      ],
+      "date": "2026-11-29",
+      "startMin": 840,
+      "duration": 30,
+      "price": 1200,
+      "status": "completed",
+      "source": "online_portal",
+      "complaint": "",
+      "createdAt": "2026-11-29T09:00:00.000Z"
+    },
+    {
+      "id": "ap_h_b7cce7ac1e04dc",
+      "clinicId": "c_dentaprime",
+      "code": "100006",
+      "patientId": "pt_2",
+      "patientName": "Murat Karahan",
+      "patientPhone": "5356128890",
+      "staffId": "st_kerem",
+      "unit": 1,
+      "procedureIds": [
+        "pr_2"
+      ],
+      "procedureNames": [
+        "Diş Taşı Temizliği (Detertraj)"
+      ],
+      "date": "2026-11-26",
+      "startMin": 540,
+      "duration": 30,
+      "price": 2400,
+      "status": "completed",
+      "source": "clinic",
+      "complaint": "",
+      "createdAt": "2026-11-26T09:00:00.000Z"
+    },
+    {
+      "id": "ap_h_e685ba70ebccc3",
+      "clinicId": "c_dentaprime",
+      "code": "100007",
+      "patientId": "pt_3",
+      "patientName": "Selin Aksoy",
+      "patientPhone": "5423319904",
+      "staffId": "st_zeynep",
+      "unit": 2,
+      "procedureIds": [
+        "pr_3"
+      ],
+      "procedureNames": [
+        "Kompozit Estetik Dolgu"
+      ],
+      "date": "2026-11-23",
+      "startMin": 600,
+      "duration": 45,
+      "price": 3200,
+      "status": "completed",
+      "source": "clinic",
+      "complaint": "",
+      "createdAt": "2026-11-23T09:00:00.000Z"
+    },
+    {
+      "id": "ap_h_96a7d30a8abdfd",
+      "clinicId": "c_dentaprime",
+      "code": "100008",
+      "patientId": "pt_4",
+      "patientName": "Caner Yıldız",
+      "patientPhone": "5384457712",
+      "staffId": "st_emre",
+      "unit": 3,
+      "procedureIds": [
+        "pr_4"
+      ],
+      "procedureNames": [
+        "Kanal Tedavisi (Endodonti)"
+      ],
+      "date": "2026-11-20",
+      "startMin": 660,
+      "duration": 60,
+      "price": 6500,
+      "status": "completed",
+      "source": "clinic",
+      "complaint": "",
+      "createdAt": "2026-11-20T09:00:00.000Z"
+    },
+    {
+      "id": "ap_h_f3419648b2819b",
+      "clinicId": "c_dentaprime",
+      "code": "100009",
+      "patientId": "pt_5",
+      "patientName": "Zehra Koç",
+      "patientPhone": "5369012234",
+      "staffId": "st_kerem",
+      "unit": 1,
+      "procedureIds": [
+        "pr_6"
+      ],
+      "procedureNames": [
+        "Titanyum Dental İmplant"
+      ],
+      "date": "2026-11-17",
+      "startMin": 720,
+      "duration": 60,
+      "price": 24000,
+      "status": "completed",
+      "source": "clinic",
+      "complaint": "",
+      "createdAt": "2026-11-17T09:00:00.000Z"
+    },
+    {
+      "id": "ap_h_a8a7d215aa228f",
+      "clinicId": "c_dentaprime",
+      "code": "100010",
+      "patientId": "pt_1",
+      "patientName": "Ayşe Demirci",
+      "patientPhone": "5327894512",
+      "staffId": "st_zeynep",
+      "unit": 2,
+      "procedureIds": [
+        "pr_1"
+      ],
+      "procedureNames": [
+        "İlk Muayene & Panoramik Röntgen"
+      ],
+      "date": "2026-11-14",
+      "startMin": 780,
+      "duration": 30,
+      "price": 1200,
+      "status": "completed",
+      "source": "online_portal",
+      "complaint": "",
+      "createdAt": "2026-11-14T09:00:00.000Z"
+    },
+    {
+      "id": "ap_h_2adcd76a36f9e6",
+      "clinicId": "c_dentaprime",
+      "code": "100011",
+      "patientId": "pt_2",
+      "patientName": "Murat Karahan",
+      "patientPhone": "5356128890",
+      "staffId": "st_emre",
+      "unit": 3,
+      "procedureIds": [
+        "pr_2"
+      ],
+      "procedureNames": [
+        "Diş Taşı Temizliği (Detertraj)"
+      ],
+      "date": "2026-11-11",
+      "startMin": 840,
+      "duration": 30,
+      "price": 2400,
+      "status": "completed",
+      "source": "clinic",
+      "complaint": "",
+      "createdAt": "2026-11-11T09:00:00.000Z"
+    },
+    {
+      "id": "ap_h_165e9c85b7394b",
+      "clinicId": "c_dentaprime",
+      "code": "100012",
+      "patientId": "pt_3",
+      "patientName": "Selin Aksoy",
+      "patientPhone": "5423319904",
+      "staffId": "st_kerem",
+      "unit": 1,
+      "procedureIds": [
+        "pr_3"
+      ],
+      "procedureNames": [
+        "Kompozit Estetik Dolgu"
+      ],
+      "date": "2026-11-08",
+      "startMin": 540,
+      "duration": 45,
+      "price": 3200,
+      "status": "completed",
+      "source": "clinic",
+      "complaint": "",
+      "createdAt": "2026-11-08T09:00:00.000Z"
+    },
+    {
+      "id": "ap_h_47accfb1b70748",
+      "clinicId": "c_dentaprime",
+      "code": "100013",
+      "patientId": "pt_4",
+      "patientName": "Caner Yıldız",
+      "patientPhone": "5384457712",
+      "staffId": "st_zeynep",
+      "unit": 2,
+      "procedureIds": [
+        "pr_4"
+      ],
+      "procedureNames": [
+        "Kanal Tedavisi (Endodonti)"
+      ],
+      "date": "2026-11-05",
+      "startMin": 600,
+      "duration": 60,
+      "price": 6500,
+      "status": "completed",
+      "source": "clinic",
+      "complaint": "",
+      "createdAt": "2026-11-05T09:00:00.000Z"
+    },
+    {
+      "id": "ap_h_4abad75078d9f6",
+      "clinicId": "c_dentaprime",
+      "code": "100014",
+      "patientId": "pt_5",
+      "patientName": "Zehra Koç",
+      "patientPhone": "5369012234",
+      "staffId": "st_emre",
+      "unit": 3,
+      "procedureIds": [
+        "pr_6"
+      ],
+      "procedureNames": [
+        "Titanyum Dental İmplant"
+      ],
+      "date": "2026-11-02",
+      "startMin": 660,
+      "duration": 60,
+      "price": 24000,
+      "status": "completed",
+      "source": "clinic",
+      "complaint": "",
+      "createdAt": "2026-11-02T09:00:00.000Z"
+    },
+    {
+      "id": "ap_h_4fbacd58906c67",
+      "clinicId": "c_dentaprime",
+      "code": "100015",
+      "patientId": "pt_1",
+      "patientName": "Ayşe Demirci",
+      "patientPhone": "5327894512",
+      "staffId": "st_kerem",
+      "unit": 1,
+      "procedureIds": [
+        "pr_1"
+      ],
+      "procedureNames": [
+        "İlk Muayene & Panoramik Röntgen"
+      ],
+      "date": "2026-10-30",
+      "startMin": 720,
+      "duration": 30,
+      "price": 1200,
+      "status": "completed",
+      "source": "online_portal",
+      "complaint": "",
+      "createdAt": "2026-10-30T09:00:00.000Z"
+    },
+    {
+      "id": "ap_h_8b249b0238418d",
+      "clinicId": "c_dentaprime",
+      "code": "100016",
+      "patientId": "pt_2",
+      "patientName": "Murat Karahan",
+      "patientPhone": "5356128890",
+      "staffId": "st_zeynep",
+      "unit": 2,
+      "procedureIds": [
+        "pr_2"
+      ],
+      "procedureNames": [
+        "Diş Taşı Temizliği (Detertraj)"
+      ],
+      "date": "2026-10-27",
+      "startMin": 780,
+      "duration": 30,
+      "price": 2400,
+      "status": "completed",
+      "source": "clinic",
+      "complaint": "",
+      "createdAt": "2026-10-27T09:00:00.000Z"
+    },
+    {
+      "id": "ap_h_001fa6cb4ad2a8",
+      "clinicId": "c_dentaprime",
+      "code": "100017",
+      "patientId": "pt_3",
+      "patientName": "Selin Aksoy",
+      "patientPhone": "5423319904",
+      "staffId": "st_emre",
+      "unit": 3,
+      "procedureIds": [
+        "pr_3"
+      ],
+      "procedureNames": [
+        "Kompozit Estetik Dolgu"
+      ],
+      "date": "2026-10-24",
+      "startMin": 840,
+      "duration": 45,
+      "price": 3200,
+      "status": "completed",
+      "source": "clinic",
+      "complaint": "",
+      "createdAt": "2026-10-24T09:00:00.000Z"
+    },
+    {
+      "id": "ap_25d7090e000a4c",
+      "clinicId": "c_dentaprime",
+      "code": "251378",
+      "patientId": "pt_1",
+      "patientName": "Ayşe Demirci",
+      "patientPhone": "5327894512",
+      "staffId": "st_emre",
+      "unit": 3,
+      "tooth": "16",
+      "procedureIds": [
+        "pr_4",
+        "pr_3"
+      ],
+      "procedureNames": [
+        "Kanal Tedavisi (Endodonti)",
+        "Kompozit Estetik Dolgu"
+      ],
+      "date": "2026-12-16",
+      "startMin": 720,
+      "duration": 90,
+      "status": "confirmed",
+      "source": "clinic",
+      "complaint": "Hasta öğleden sonra müsait",
+      "prepNote": "Güncel hazırlık notu",
+      "createdAt": "2026-12-16T05:49:38.920Z"
+    }
+  ],
+  "waitlist": [
+    {
+      "id": "wl_0c5b2c14885144",
+      "clinicId": "c_dentaprime",
+      "patientId": "pt_3",
+      "patientName": "Selin Aksoy",
+      "patientPhone": "5423319904",
+      "staffId": "st_zeynep",
+      "procedureName": "Şeffaf Plak",
+      "preferredNote": "Sabah",
+      "createdAt": "2026-12-16T06:04:13.864Z"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "blk_a1a56223523fbe",
+      "clinicId": "c_dentaprime",
+      "date": "2026-12-16",
+      "startMin": 720,
+      "duration": 20,
+      "unit": 2,
+      "staffId": null,
+      "type": "acil",
+      "title": "Acil Blok",
+      "createdAt": "2026-12-16T06:04:13.868Z"
+    }
+  ],
+  "utsRecords": [
+    {
+      "id": "uts_671463fa2188fa",
+      "clinicId": "c_dentaprime",
+      "patientId": "pt_2",
+      "dentistId": "st_kerem",
+      "tooth": "37",
+      "brand": "Nobel Active",
+      "udi": "(01)00012345",
+      "date": "2026-12-16",
+      "note": ""
+    }
+  ]
+}

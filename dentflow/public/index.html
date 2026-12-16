@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DentaFlow — Diş Kliniği Randevu ve Hasta Takip Sistemi</title>
+  <link rel="icon" type="image/svg+xml" href="/assets/marks/logo.svg">
+  <link rel="stylesheet" href="/assets/css/app.css?v=3">
+</head>
+<body>
+  <header class="site-nav">
+    <div class="site-nav-inner">
+      <a href="/" class="brand-mark">
+        <img src="/assets/marks/logo.svg" alt="DentaFlow">
+        <span>DentaFlow</span>
+      </a>
+      <div style="display:flex;align-items:center;gap:16px">
+        <a href="/c/dentaprime/randevu" class="muted small">Hasta Randevu Portalı</a>
+        <a href="/kayit" class="muted small">Yeni Klinik</a>
+        <a href="/c/dentaprime/giris" class="btn btn-primary btn-sm">Klinik Girişi</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero-clinical">
+      <div>
+        <h1>Diş klinikleri için koltuk planlama ve hasta takip sistemi</h1>
+        <p>
+          Hekim ve ünitleri ayrı kaynaklar olarak planlayın, 10 dakikalık slotlarla çakışmasız takvim kurun,
+          32 diş FDI odontogramı, bekleme listesi, e-rıza ve ÜTS izlenebilirliğini tek panelde yönetin.
+        </p>
+        <div style="display:flex;flex-wrap:wrap;gap:12px">
+          <a href="/c/dentaprime/giris" class="btn btn-primary" style="min-height:44px;padding:0 20px">Klinik Panelini Aç</a>
+          <a href="/kayit" class="btn" style="min-height:44px;padding:0 20px">Yeni Klinik Oluştur</a>
+        </div>
+      </div>
+
+      <div class="card card-pad">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px">
+          <span style="font-weight:500;font-size:14px">Klinik Çalışma Alanı</span>
+          <span class="mono small muted">10 dk slot · Çift kaynak</span>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:8px;font-size:13.5px">
+          <div style="padding:12px;background:var(--surface-2);border-radius:8px;display:flex;justify-content:space-between;align-items:center">
+            <div>
+              <div style="font-weight:500">Saatlik Ünit ve Hekim Takvimi</div>
+              <div class="muted small">Çoklu işlem, özel süre, hasta notu ve gelecek seans planlama</div>
+            </div>
+            <span class="status-dot busy"></span>
+          </div>
+          <div style="padding:12px;background:var(--surface-2);border-radius:8px;display:flex;justify-content:space-between;align-items:center">
+            <div>
+              <div style="font-weight:500">Hasta Kartı ve FDI Odontogram</div>
+              <div class="muted small">Alerji ve sistemik uyarılar, 32 diş durumu ve klinik notlar</div>
+            </div>
+            <span class="status-dot available"></span>
+          </div>
+          <div style="padding:12px;background:var(--surface-2);border-radius:8px;display:flex;justify-content:space-between;align-items:center">
+            <div>
+              <div style="font-weight:500">Bekleme Listesi, e-Rıza ve ÜTS</div>
+              <div class="muted small">Boşalan slota atama, onam takibi ve implant lot kaydı</div>
+            </div>
+            <span class="status-dot waiting"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section style="margin-top:32px">
+      <div style="margin-bottom:16px">
+        <h2 style="margin:0;font-size:18px;font-weight:500">Kayıtlı Demo Klinikler</h2>
+      </div>
+      <div id="demo-clinics" class="grid-2"></div>
+    </section>
+  </main>
+
+  <script type="module" src="/assets/js/home.js"></script>
+</body>
+</html>
